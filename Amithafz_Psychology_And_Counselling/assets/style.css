@@ -194,3 +194,4 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .nav li a{display:flex;align-items:center;min-height:40px;padding:6px 13px;font-size:15px;line-height:1.3;background:#fff;border:1px solid #12485633}
 .nav li a[aria-current]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .s{top:64px}}
+.vids h3{font-size:.88rem;line-height:1.5;font-weight:600;margin-top:10px}.vids .card{padding:16px}.vids .card p:not(.med){font-size:13px}

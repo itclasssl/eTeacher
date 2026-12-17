@@ -338,6 +338,7 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .nav li a{display:flex;align-items:center;min-height:40px;padding:6px 13px;font-size:15px;line-height:1.3;background:#fff;border:1px solid #12485633}
 .nav li a[aria-current]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .s{top:64px}}
+.vids h3{font-size:.88rem;line-height:1.5;font-weight:600;margin-top:10px}.vids .card{padding:16px}.vids .card p:not(.med){font-size:13px}
 """
 
 JS = r"""
@@ -420,7 +421,7 @@ def body(l,p):
             m=f'<img class="thumb" loading="lazy" width="480" height="360" src="https://i.ytimg.com/vi/{E(v)}/hqdefault.jpg" alt="">' if v else '<div class="thumb">▶</div>'
             tag,at=("a",f' href="https://www.youtube.com/watch?v={E(v)}" target="_blank" rel="noopener"') if v else ("div","")
             c+=f'<{tag} class="g card"{at}>{m}<h3>{E(t)}</h3><p>{E(d)}</p>{'<p class="med">⚕️ '+u("med",l)+'</p>' if v in ("yss26dP2ZnQ","4YLB0ZEKSmI") else ''}</{tag}>'
-        return h+pl+(f'<div class="grid" style="margin-top:20px">{c}</div>' if c else "")
+        return h+(f'<div class="grid vids">{c}</div>' if c else "")
     if p=="contact":
         t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
@@ -451,7 +452,7 @@ def page(l,p):
     d=E(SUB[l] if p=="home" else f"{U[p][l]} — {SUB[l]}")
     return f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(title)}</title><meta name="description" content="{d}">
 <link rel="canonical" href="{url}">{alt}
