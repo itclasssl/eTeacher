@@ -16,6 +16,11 @@ TEAM = [  # name, role, qualifications, languages
  ("Counsellor Name", "Psychological Counsellor", "Add qualifications", "English, සිංහල"),
  ("Counsellor Name", "Educational Counsellor", "Add qualifications", "English, தமிழ்"),
 ]
+SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
+ ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "4.00 PM – 8.00 PM"),
+ ("Saturday|සෙනසුරාදා|சனி", "9.00 AM – 5.00 PM"),
+ ("Sunday|ඉරිදා|ஞாயிறு", "By appointment|හමුවීම් මගින්|முன்பதிவின் மூலம்"),
+]
 ARTICLES = [  # YouTube video ID ("" = placeholder art), title, summary
  ("", "Understanding everyday stress", "Replace with your article summary and YouTube video ID."),
  ("", "Talking to your teenager", "Replace with your article summary and YouTube video ID."),
@@ -69,6 +74,7 @@ U = {k: T(v) for k, v in {
 "afternoon":"Afternoon|දහවල්|பிற்பகல்",
 "evening":"Evening|සවස|மாலை",
 "filter":"Filter topics…|මාතෘකා සොයන්න…|தலைப்புகளைத் தேடுக…",
+"slots":"Available time slots|හමුවිය හැකි වේලාවන්|சந்திக்கக்கூடிய நேரங்கள்",
 "noresult":"No results|ප්‍රතිඵල නැත|முடிவுகள் இல்லை",
 }.items()}
 
@@ -292,6 +298,21 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:600;padding:
 form.ap input:not([type=radio]):not([type=checkbox]),form.ap select,form.ap textarea{border:1.5px solid var(--acc);background:rgba(255,255,255,.85);transition:box-shadow .2s}
 form.ap input:focus,form.ap select:focus,form.ap textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(18,72,86,.22)}
 form.ap .chk input{accent-color:#124856}
+
+main>h1.ct{text-align:left!important;margin-bottom:.45em}
+.cl{display:grid;grid-template-columns:330px 1fr;gap:24px;align-items:start}
+.me{margin:0;display:grid;gap:14px}.me h3,.me h4{margin:0}.me h3{font-family:Head,Georgia,serif;font-size:1.3rem}
+.me h4{margin-top:8px}.me .btn{padding:13px 16px;overflow-wrap:anywhere;min-width:0}
+.btn.mail{background:#fff;color:var(--acc);font-weight:400}
+.slots{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.slots li{display:grid;line-height:1.45;padding:10px 14px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622}
+.slots span{font-size:13px;color:var(--mut)}.slots b{font-weight:600}
+.cl h2{text-align:left;margin:0 0 12px;font-size:1.3rem}
+.cl .grid{grid-template-columns:1fr 1fr}
+.av{width:72px;height:72px;font-size:30px;color:#fff;font-family:Head,Georgia,serif;background:radial-gradient(circle at 30% 25%,#8fb9c4,#124856 60%)}
+.card h3{margin-top:14px}.card .role{color:var(--acc);font-weight:600}
+@media(max-width:900px){.cl{grid-template-columns:1fr}}
+@media(max-width:600px){.cl .grid{grid-template-columns:1fr}}
 """
 
 JS = r"""
@@ -374,8 +395,9 @@ def body(l,p):
             c+=f'<{tag} class="g card"{at}>{m}<h3>{E(t)}</h3><p>{E(d)}</p></{tag}>'
         return h+f'<div class="grid">{c}</div>'
     if p=="contact":
-        t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p><b>{E(r)}</b><br>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
-        return h+f'<div class="g box" style="text-align:center"><h3>Amithafz</h3><p><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp {PHONE}</a></p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div><h2>{u("team",l)}</h2><div class="grid">{t}</div>'+crisis(l)
+        t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
+        sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
+        return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="grid">{t}</div></section></div>'''+crisis(l)
 
 def page(l,p):
     root="../" if l!="en" else ""

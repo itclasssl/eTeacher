@@ -169,3 +169,18 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:600;padding:
 form.ap input:not([type=radio]):not([type=checkbox]),form.ap select,form.ap textarea{border:1.5px solid var(--acc);background:rgba(255,255,255,.85);transition:box-shadow .2s}
 form.ap input:focus,form.ap select:focus,form.ap textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(18,72,86,.22)}
 form.ap .chk input{accent-color:#124856}
+
+main>h1.ct{text-align:left!important;margin-bottom:.45em}
+.cl{display:grid;grid-template-columns:330px 1fr;gap:24px;align-items:start}
+.me{margin:0;display:grid;gap:14px}.me h3,.me h4{margin:0}.me h3{font-family:Head,Georgia,serif;font-size:1.3rem}
+.me h4{margin-top:8px}.me .btn{padding:13px 16px;overflow-wrap:anywhere;min-width:0}
+.btn.mail{background:#fff;color:var(--acc);font-weight:400}
+.slots{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.slots li{display:grid;line-height:1.45;padding:10px 14px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622}
+.slots span{font-size:13px;color:var(--mut)}.slots b{font-weight:600}
+.cl h2{text-align:left;margin:0 0 12px;font-size:1.3rem}
+.cl .grid{grid-template-columns:1fr 1fr}
+.av{width:72px;height:72px;font-size:30px;color:#fff;font-family:Head,Georgia,serif;background:radial-gradient(circle at 30% 25%,#8fb9c4,#124856 60%)}
+.card h3{margin-top:14px}.card .role{color:var(--acc);font-weight:600}
+@media(max-width:900px){.cl{grid-template-columns:1fr}}
+@media(max-width:600px){.cl .grid{grid-template-columns:1fr}}
