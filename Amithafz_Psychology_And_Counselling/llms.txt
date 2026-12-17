@@ -14,6 +14,10 @@ Email: hello@example.com
 - Adjustment Issues: Support for individuals experiencing adjustment issues
 - Personal Development: Helping individuals unlock their full potential
 - Internship Training for Counselling Students: Hands-on experience applying classroom learning in real-world settings
+- Active Listening Sessions: One-on-one support and a dedicated space to talk and feel heard
+- Psychology Courses: Courses in counselling and psychology, with a syllabus for each
+- School for Special Needs: Morning and afternoon development programmes for children aged 5 to 12
+- Therapies: CBT, mindfulness, counselling and other approaches to support you
 
 ## Pages
 - [Home](https://YOUR-USERNAME.github.io/YOUR-REPO/)

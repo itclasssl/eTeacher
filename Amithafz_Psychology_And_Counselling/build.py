@@ -106,6 +106,13 @@ SERVICES = [("💍",T("Premarital Counselling|විවාහයට පෙර �
 ("🌱",T("Personal Development|පෞරුෂ සංවර්ධනය|தனிநபர் மேம்பாடு"),T("Helping individuals unlock their full potential|ඔබේ පූර්ණ හැකියාව අවදි කිරීම|உங்கள் முழுத் திறனை வெளிக்கொணர்தல்")),
 ("📋",T("Internship Training for Counselling Students|උපදේශන සිසුන්ට සීමාවාසික පුහුණුව|ஆலோசனை மாணவர்களுக்கான உள்ளகப் பயிற்சி"),T("Hands-on experience applying classroom learning in real-world settings|පන්තියේ දැනුම සැබෑ පරිසරයක යෙදීමට ප්‍රායෝගික අත්දැකීම්|வகுப்பறைக் கற்றலை நடைமுறையில் பயன்படுத்தும் அனுபவம்"))]
 
+SERVICES += [
+("👂",T("Active Listening Sessions|ක්‍රියාකාරී සවන්දීමේ සැසි|செயலூக்கமான செவிமடுப்பு அமர்வுகள்"),T("One-on-one support and a dedicated space to talk and feel heard|කතා කිරීමට සහ ඔබට සවන්දෙන බව දැනීමට තනි පුද්ගල සහාය|பேசவும் கேட்கப்படுவதை உணரவும் தனிநபர் ஆதரவு")),
+("📚",T("Psychology Courses|මනෝවිද්‍යා පාඨමාලා|உளவியல் பாடநெறிகள்"),T("Courses in counselling and psychology, with a syllabus for each|උපදේශනය සහ මනෝවිද්‍යාව පිළිබඳ පාඨමාලා සහ විෂය නිර්දේශ|ஆலோசனை, உளவியல் பாடநெறிகளும் பாடத்திட்டங்களும்")),
+("🏫",T("School for Special Needs|විශේෂ අවශ්‍යතා සහිත දරුවන් සඳහා පාසල|விசேட தேவையுடைய பிள்ளைகளுக்கான பாடசாலை"),T("Morning and afternoon development programmes for children aged 5 to 12|වයස 5 සිට 12 දක්වා දරුවන්ට උදෑසන සහ දහවල් සංවර්ධන වැඩසටහන්|5 முதல் 12 வயதுப் பிள்ளைகளுக்கு காலை, பிற்பகல் மேம்பாட்டுத் திட்டங்கள்")),
+("🌿",T("Therapies|ප්‍රතිකාර ක්‍රම|சிகிச்சை முறைகள்"),T("CBT, mindfulness, counselling and other approaches to support you|CBT, සිහිය, උපදේශනය සහ වෙනත් සහාය ක්‍රම|CBT, மனநிறைவுக் கவனம், ஆலோசனை மற்றும் பிற அணுகுமுறைகள்")),
+]
+SVC_LINK = {8:"topics.html#listening", 9:"courses.html", 10:"topics.html#special", 11:"topics.html#therapies"}
 BOOK = [T(x) for x in ["Listener|සවන්දෙන්නෙක්|செவிமடுப்பவர்","In-person meeting|මුහුණට මුහුණ හමුව|நேரடி சந்திப்பு","Online counselling|මාර්ගගත උපදේශනය|இணையவழி ஆலோசனை","Psychological testing|මනෝවිද්‍යාත්මක පරීක්ෂණ|உளவியல் பரிசோதனை","Trainings and courses|පුහුණු සහ පාඨමාලා|பயிற்சிகள் மற்றும் பாடநெறிகள்"]]
 
 TOPICS = [(T("Conditions|තත්ත්වයන්|நிலைமைகள்"),["ADHD|ADHD|ADHD","Addiction|ඇබ්බැහිය|அடிமையாதல்","Anxiety|කාංසාව|பதகளிப்பு","Bipolar|ද්විධ්‍රැව තත්ත්වය|இருமுனைக் கோளாறு","Depression|විෂාදය|மனச்சோர்வு","Eating disorder|ආහාර ගැනීමේ ආබාධ|உணவுக் கோளாறு","OCD|OCD|OCD","Panic|භීතිකාව|திடீர் பீதி","PTSD|PTSD|PTSD","Trauma|මානසික කම්පනය|மன அதிர்ச்சி","Suicide|සියදිවි හානිකර ගැනීමේ සිතුවිලි|தற்கொலை எண்ணங்கள்","Self-harm|ස්වයං හානි|சுய தீங்கு"]),
@@ -453,7 +460,7 @@ def crisis(l):
 
 def body(l,p):
     book=fn("appointments")
-    cards=lambda: '<div class="grid">'+"".join(f'<a class="g card" id="s{n}" href="{book}?topic={quote(t["en"])}"><span class="ic">{i}</span><h3>{E(t[l])}</h3><p>{E(d[l])}</p></a>' for n,(i,t,d) in enumerate(SERVICES))+'</div>'
+    cards=lambda: '<div class="grid">'+"".join(f'<a class="g card" id="s{n}" href="{SVC_LINK.get(n) or book+"?topic="+quote(t["en"])}"><span class="ic">{i}</span><h3>{E(t[l])}</h3><p>{E(d[l])}</p></a>' for n,(i,t,d) in enumerate(SERVICES))+'</div>'
     faq=f'<h2>{u("faq",l)}</h2>'+"".join(f'<details class="g"><summary>{E(a[l])}</summary><p>{E(b[l])}</p></details>' for a,b in FAQ)
     if p=="home":
         s_="".join(f'<div class="slide"><div class="g hero"><{"h1" if n==0 else "h2"} class="ht">{E(t[l])}</{"h1" if n==0 else "h2"}><p class="lead">{E(SUB[l])}</p><div class="cta"><a class="btn gold" href="{book}">{u("book",l)}</a><a class="btn green" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I_WA}{u("chat",l)}</a></div></div></div>' for n,t in enumerate(SLIDES))
@@ -480,7 +487,7 @@ def body(l,p):
     if p=="topics":
         out=h+f'<p class="lead sub">{u("topicsub",l)}</p><div class="tf"><input id="tf" type="search" placeholder="{u("filter",l)}" aria-label="{u("filter",l)}"><p id="tn" hidden>{u("noresult",l)}</p></div><div class="tg">'
         for ico_,(g,items) in zip(["🧩","🌿","🤝","✨"],TOPICS):
-            out+=f'<section class="g box"><h2><span class="ic">{ico_}</span>{E(g[l])}</h2><div class="chips">'+"".join(f'<a href="{book}?topic={quote(T(x)["en"])}" data-k="{E(x.lower())}">{E(T(x)[l])}</a>' for x in items)+'</div></section>'
+            out+=f'<section class="g box"{' id="therapies"' if ico_=="🌿" else ""} style="scroll-margin-top:100px"><h2><span class="ic">{ico_}</span>{E(g[l])}</h2><div class="chips">'+"".join(f'<a href="{book}?topic={quote(T(x)["en"])}" data-k="{E(x.lower())}">{E(T(x)[l])}</a>' for x in items)+'</div></section>'
         sp="".join(f'<details class="g prog"><summary><span class="ic">{i_}</span><span><b>{E(t[l])}</b><small>{E(st[l])}</small></span></summary><ol>'+"".join(f'<li>{E(T(x)[l])}</li>' for x in xs)+'</ol></details>' for i_,t,st,xs in PROGRAMMES)
         L_=[E(x[l]) for x in LISTEN]
         out+=f'</div><section class="sp" id="listening"><h2>👂 {L_[0]}</h2><div class="g box ls"><p>{L_[1]}</p><p>{L_[2]}</p><h3>{L_[3]}</h3><ul>'+"".join(f"<li>{x}</li>" for x in L_[4:])+f'</ul><p class="spb"><a class="btn" href="{book}?topic={quote(LISTEN[0]["en"])}">{u("book",l)}</a></p></div>'
