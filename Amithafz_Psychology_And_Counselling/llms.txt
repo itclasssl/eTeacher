@@ -1,0 +1,30 @@
+# Amithafz Psychology
+
+> Confidential counselling in English, Sinhala and Tamil. In person in Sri Lanka or online.
+
+WhatsApp: +94729622034
+Email: hello@example.com
+
+## Services
+- Premarital Counselling: Building a strong foundation for marriage
+- Marital Counselling: Strengthening your relationship
+- Psychological Counselling: Counselling for psychological concerns
+- Educational Counselling: Supporting your education journey
+- Work-Related Stress: Support to help individuals manage work-related stress
+- Adjustment Issues: Support for individuals experiencing adjustment issues
+- Personal Development: Helping individuals unlock their full potential
+- Internship Training for Counselling Students: Hands-on experience applying classroom learning in real-world settings
+
+## Pages
+- [Home](https://YOUR-USERNAME.github.io/YOUR-REPO/)
+- [Our Services](https://YOUR-USERNAME.github.io/YOUR-REPO/services.html)
+- [Appointments](https://YOUR-USERNAME.github.io/YOUR-REPO/appointments.html)
+- [Topics](https://YOUR-USERNAME.github.io/YOUR-REPO/topics.html)
+- [Courses](https://YOUR-USERNAME.github.io/YOUR-REPO/courses.html)
+- [Articles](https://YOUR-USERNAME.github.io/YOUR-REPO/articles.html)
+- [Contact](https://YOUR-USERNAME.github.io/YOUR-REPO/contact.html)
+
+## Crisis support in Sri Lanka
+- 1333 (24/7 crisis line)
+- 1926 (National Mental Health Helpline)
+- 1990 (ambulance)
