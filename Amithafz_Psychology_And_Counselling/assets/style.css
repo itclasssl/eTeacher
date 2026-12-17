@@ -1,6 +1,6 @@
 
+:root{color-scheme:only light}
 :root{--ink:#17263a;--mut:#4b5d73;--acc:#0f6b66;--glass:rgba(255,255,255,.58);--edge:rgba(255,255,255,.85);--bg:#e9f1f2;--sh:0 10px 40px rgba(18,72,86,.14)}
-@media(prefers-color-scheme:dark){:root{--ink:#eaf2f7;--mut:#b4c4d2;--acc:#6fd6cc;--glass:rgba(24,40,56,.58);--edge:rgba(255,255,255,.14);--bg:#0b1520;--sh:0 10px 40px rgba(0,0,0,.45)}}
 *{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;font:17px/1.7 system-ui,-apple-system,"Segoe UI","Noto Sans","Noto Sans Sinhala","Noto Sans Tamil",sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
 .orbs{position:fixed;inset:0;z-index:-1;background:radial-gradient(42rem 32rem at 5% 10%,#c1f2fe55,transparent 70%),radial-gradient(40rem 34rem at 100% 30%,#8fcddd55,transparent 70%),radial-gradient(45rem 30rem at 30% 105%,#d6f6fd66,transparent 70%)}
@@ -64,7 +64,6 @@ footer a{margin:0 7px}
 body{font-family:Body,system-ui,"Noto Sans Sinhala","Noto Sans Tamil",sans-serif}
 h1,h2,.logo span{font-family:Head,Georgia,"Noto Serif Sinhala","Noto Serif Tamil",serif}
 .orbs{background:radial-gradient(48rem 36rem at 0 8%,#a5e6f5aa,transparent 70%),radial-gradient(44rem 36rem at 100% 12%,#c1f2febb,transparent 70%),radial-gradient(48rem 32rem at 65% 105%,#d6f6fdaa,transparent 70%),radial-gradient(34rem 30rem at 0 95%,#b5e4f0aa,transparent 70%)}
-@media(prefers-color-scheme:dark){.orbs{opacity:.22}}
 .g{border-width:1.5px;box-shadow:var(--sh),inset 0 2px 1px var(--edge),inset 0 -14px 26px -18px rgba(18,72,86,.22)}
 .i{width:20px;height:20px;flex:none}
 .top{display:block;padding:7px 0;background:var(--bar);color:#fff}
@@ -164,11 +163,9 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:600;padding:
 @media(max-width:700px){.slide .hero{min-height:270px}.opts{grid-template-columns:1fr 1fr;gap:9px}.opt{padding:11px}.opt small{display:none}form.ap{padding:18px}.act .btn{width:100%}.tg{grid-template-columns:1fr}}
 
 :root{--ink:#123a45;--mut:#42636d;--acc:#124856;--bg:#ebfaff;--bar:#124856}
-@media(prefers-color-scheme:dark){:root{--ink:#e6f8fd;--mut:#acd0da;--acc:#c1f2fe;--bg:#0a2229}}
 .logo img{width:54px;height:54px;flex:none;border-radius:50%;box-shadow:0 6px 14px -6px #12485680}
 .btn.gold{background:linear-gradient(#d6f7fe,#aee9f8);color:#124856}
 @media(max-width:700px){.logo img{width:40px;height:40px}}
 form.ap input:not([type=radio]):not([type=checkbox]),form.ap select,form.ap textarea{border:1.5px solid var(--acc);background:rgba(255,255,255,.85);transition:box-shadow .2s}
 form.ap input:focus,form.ap select:focus,form.ap textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(18,72,86,.22)}
 form.ap .chk input{accent-color:#124856}
-@media(prefers-color-scheme:dark){form.ap input:not([type=radio]):not([type=checkbox]),form.ap select,form.ap textarea{background:rgba(10,34,41,.7)}}
