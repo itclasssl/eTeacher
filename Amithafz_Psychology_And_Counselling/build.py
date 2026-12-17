@@ -21,10 +21,21 @@ SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
  ("Saturday|සෙනසුරාදා|சனி", "9.00 AM – 5.00 PM"),
  ("Sunday|ඉරිදා|ஞாயிறு", "By appointment|හමුවීම් මගින්|முன்பதிவின் மூலம்"),
 ]
-ARTICLES = [  # YouTube video ID ("" = placeholder art), title, summary
- ("", "Understanding everyday stress", "Replace with your article summary and YouTube video ID."),
- ("", "Talking to your teenager", "Replace with your article summary and YouTube video ID."),
- ("", "Preparing for marriage", "Replace with your article summary and YouTube video ID."),
+PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
+ARTICLES = [  # YouTube video ID, title, date. Add one line per new video.
+ ('0uPbB8-DRTI', 'மாதவிடாய் சுழற்சி மற்றும் மனநலம் பெண்களின் உணர்ச்சிப் பயணத்தை | Menstrual Cycle', 'Nov 24, 2026'),
+ ('QyF8-quBH7I', 'மன அழுத்தத்தை சமாளிப்பது எப்படி 5 Stress Management Tips in Tamil How to Control Emotion', 'Nov 20, 2026'),
+ ('yss26dP2ZnQ', 'மனச்சோர்வுக்கும் குடல் ஆரோக்கியத்திற்கும் என்ன தொடர்பு? | Psychology Tamil Popular Online Resources', 'Nov 14, 2026'),
+ ('4YLB0ZEKSmI', 'பள்ளி குழந்தைகள் எதிர்கொள்ளும் கவனக்குறைவு மற்றும் மருத்துவ முறைகள் பற்றி', 'Nov 3, 2026'),
+ ('aQsW6WDez0U', 'Sleep தூக்கமின்மை & உடல் பருமன் & அதன் தீர்வுகள் | இரவில் சரியான தூக்கம் இல்லையா', 'Sep 6, 2026'),
+ ('rVp7yYnQ8Ws', "குழந்தைகளின் மனநலத்தை வளர்க்கும் 5 வழிகள் | Children's Mental development?", 'Sep 3, 2026'),
+ ('8BaCP5SopQg', 'அபூர்வ ரகசியங்களை பற்றி உலகம் அறிய AI குரல் வழியாக அறியாத நாளமில்லா சுரப்பி மண்டலம்', 'Aug 24, 2026'),
+ ('oLG6hz5A4zY', 'மனித மூளை எப்படி செயல்படுகிறது? 🧠 | முன்மூளை நடுமூளை பின்மூளை | Memory Emotions Behaviour Explained', 'Aug 17, 2026'),
+ ('QnzYWleXUoU', 'Overthinking-ஐ நிறுத்த முடியவில்லையா? காரணம் உங்கள் மனம் அல்ல, மூளை எப்படி செயல்படுகிறது என்பதுதான்!', 'Aug 5, 2026'),
+ ('L8YJkmLveDY', 'What is the meaning of humanistic Psychology in Tamil மனிதநேய_உளவியல்', 'Jul 26, 2026'),
+ ('L5UJ_CQIdI4', 'What is an informative illustration? கெஸ்டால்ட் உளவியலி Gestalt Psychology in Tamil Day3', 'Jul 20, 2026'),
+ ('JGh0GlEnGJs', 'What is Psychoanalysis? Theory Explained for Beginners in Tamil பிராய்டும்_நனவிலி_மனமும்', 'Jul 19, 2026'),
+ ('BamV_zkljVQ', 'What Is Behaviorism in Tamil நடத்தைவியல்_அறிமுகம் Day 01', 'Jul 16, 2026'),
 ]
 # ==================================================================
 
@@ -75,6 +86,10 @@ U = {k: T(v) for k, v in {
 "evening":"Evening|සවස|மாலை",
 "filter":"Filter topics…|මාතෘකා සොයන්න…|தலைப்புகளைத் தேடுக…",
 "slots":"Available time slots|හමුවිය හැකි වේලාවන්|சந்திக்கக்கூடிய நேரங்கள்",
+"videos":"Psychology and counselling videos|මනෝවිද්‍යාව සහ උපදේශන වීඩියෝ|உளவியல் மற்றும் ஆலோசனை காணொளிகள்",
+"vhint":"Tap the playlist icon at the top of the player to see all videos.|සියලු වීඩියෝ බැලීමට ප්ලේයරයේ ඉහළ ඇති playlist අයිකනය ඔබන්න.|அனைத்து காணொளிகளையும் பார்க்க, player-இன் மேலே உள்ள playlist ஐகானைத் தட்டவும்.",
+"yt":"View all videos on YouTube|සියලු වීඩියෝ YouTube හි බලන්න|அனைத்து காணொளிகளையும் YouTube இல் பார்க்க",
+"med":"Don't stop or change prescribed medication without talking to your doctor.|ඔබේ වෛද්‍යවරයා සමඟ කතා නොකර නියම කළ ඖෂධ නවත්වන්න හෝ වෙනස් කරන්න එපා.|உங்கள் மருத்துவரிடம் பேசாமல், பரிந்துரைக்கப்பட்ட மருந்துகளை நிறுத்தவோ மாற்றவோ வேண்டாம்.",
 "noresult":"No results|ප්‍රතිඵල නැත|முடிவுகள் இல்லை",
 }.items()}
 
@@ -313,6 +328,16 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .card h3{margin-top:14px}.card .role{color:var(--acc);font-weight:600}
 @media(max-width:900px){.cl{grid-template-columns:1fr}}
 @media(max-width:600px){.cl .grid{grid-template-columns:1fr}}
+.pl{margin:0 auto;max-width:900px;text-align:center}.pl h2{margin:0 0 14px;font-size:1.35rem}.pl p{color:var(--mut);font-size:14px}
+.pl iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:20px;background:#124856}
+.card .med{margin-top:10px;padding:8px 12px;border-radius:14px;background:#fff4d6;color:#5c4400;font-size:13px;line-height:1.5}
+@media(max-width:1200px){header.w{position:static}
+.nav{flex-wrap:wrap;border-radius:28px}
+.rb.menu{display:none}
+.nav ul,.nav ul.open{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:7px;position:static;order:5;width:100%;padding:4px 0 2px;background:none;box-shadow:none;border-radius:0}
+.nav li a{display:flex;align-items:center;min-height:40px;padding:6px 13px;font-size:15px;line-height:1.3;background:#fff;border:1px solid #12485633}
+.nav li a[aria-current]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.s{top:64px}}
 """
 
 JS = r"""
@@ -388,12 +413,14 @@ def body(l,p):
     if p=="courses":
         return h+"".join(f'<details class="g" id="c{n}"><summary>{E(t[l])}</summary><p><b>{u("syllabus",l)}</b></p><ol>'+"".join(f"<li>{E(T(m)[l])}</li>" for m in ms)+f'</ol><a class="btn" href="{book}?topic={quote(t["en"])}">{u("book",l)}</a></details>' for n,(t,ms) in enumerate(COURSES))
     if p=="articles":
+        pl=f'''<section class="g box pl"><h2>{u("videos",l)}</h2><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list={PLAYLIST}" title="{u("videos",l)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>{u("vhint",l)}</p><a class="btn gold" href="https://www.youtube.com/playlist?list={PLAYLIST}" target="_blank" rel="noopener">▶ {u("yt",l)}</a></section>'''
         c=""
         for v,t,d in ARTICLES:
+            if not v: continue  # cards appear once a video ID is filled in
             m=f'<img class="thumb" loading="lazy" width="480" height="360" src="https://i.ytimg.com/vi/{E(v)}/hqdefault.jpg" alt="">' if v else '<div class="thumb">▶</div>'
             tag,at=("a",f' href="https://www.youtube.com/watch?v={E(v)}" target="_blank" rel="noopener"') if v else ("div","")
-            c+=f'<{tag} class="g card"{at}>{m}<h3>{E(t)}</h3><p>{E(d)}</p></{tag}>'
-        return h+f'<div class="grid">{c}</div>'
+            c+=f'<{tag} class="g card"{at}>{m}<h3>{E(t)}</h3><p>{E(d)}</p>{'<p class="med">⚕️ '+u("med",l)+'</p>' if v in ("yss26dP2ZnQ","4YLB0ZEKSmI") else ''}</{tag}>'
+        return h+pl+(f'<div class="grid" style="margin-top:20px">{c}</div>' if c else "")
     if p=="contact":
         t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
@@ -424,7 +451,7 @@ def page(l,p):
     d=E(SUB[l] if p=="home" else f"{U[p][l]} — {SUB[l]}")
     return f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(title)}</title><meta name="description" content="{d}">
 <link rel="canonical" href="{url}">{alt}
