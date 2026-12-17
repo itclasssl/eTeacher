@@ -22,7 +22,9 @@ SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
  ("Sunday|ඉරිදා|ஞாயிறு", "By appointment|හමුවීම් මගින්|முன்பதிவின் மூலம்"),
 ]
 PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
-ARTICLES = [  # YouTube video ID, title, date. Add one line per new video.
+ARTICLES = [  # (link, title, date). Newest first. link = YouTube video ID, or a full LinkedIn / Facebook / website URL:
+ # ('https://www.linkedin.com/pulse/your-article', 'My LinkedIn article', 'Dec 17, 2026'),
+ # ('https://www.facebook.com/yourpage/posts/123', 'My Facebook post', 'Dec 17, 2026'),
  ('0uPbB8-DRTI', 'மாதவிடாய் சுழற்சி மற்றும் மனநலம் பெண்களின் உணர்ச்சிப் பயணத்தை | Menstrual Cycle', 'Nov 24, 2026'),
  ('QyF8-quBH7I', 'மன அழுத்தத்தை சமாளிப்பது எப்படி 5 Stress Management Tips in Tamil How to Control Emotion', 'Nov 20, 2026'),
  ('yss26dP2ZnQ', 'மனச்சோர்வுக்கும் குடல் ஆரோக்கியத்திற்கும் என்ன தொடர்பு? | Psychology Tamil Popular Online Resources', 'Nov 14, 2026'),
@@ -90,6 +92,8 @@ U = {k: T(v) for k, v in {
 "vhint":"Tap the playlist icon at the top of the player to see all videos.|සියලු වීඩියෝ බැලීමට ප්ලේයරයේ ඉහළ ඇති playlist අයිකනය ඔබන්න.|அனைத்து காணொளிகளையும் பார்க்க, player-இன் மேலே உள்ள playlist ஐகானைத் தட்டவும்.",
 "yt":"View all videos on YouTube|සියලු වීඩියෝ YouTube හි බලන්න|அனைத்து காணொளிகளையும் YouTube இல் பார்க்க",
 "med":"Don't stop or change prescribed medication without talking to your doctor.|ඔබේ වෛද්‍යවරයා සමඟ කතා නොකර නියම කළ ඖෂධ නවත්වන්න හෝ වෙනස් කරන්න එපා.|உங்கள் மருத்துவரிடம் பேசாமல், பரிந்துரைக்கப்பட்ட மருந்துகளை நிறுத்தவோ மாற்றவோ வேண்டாம்.",
+"watch":"Watch on|නරඹන්න:|பார்க்க:",
+"read":"Read on|කියවන්න:|படிக்க:",
 "noresult":"No results|ප්‍රතිඵල නැත|முடிவுகள் இல்லை",
 }.items()}
 
@@ -339,6 +343,16 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .nav li a[aria-current]{background:var(--acc);color:#fff;border-color:var(--acc)}
 .s{top:64px}}
 .vids h3{font-size:.88rem;line-height:1.5;font-weight:600;margin-top:10px}.vids .card{padding:16px}.vids .card p:not(.med){font-size:13px}
+.arts{max-width:900px;margin:auto}.art.g{margin:10px 0;padding:8px 18px;border-radius:20px}
+.art summary{justify-content:flex-start!important}.art summary:after{margin-left:auto}
+.art .t{font-size:.92rem;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.src{flex:none;font-size:11.5px;color:#fff;padding:3px 9px;border-radius:99px;background:var(--acc)}
+.src.youtube{background:#c4302b}.src.linkedin{background:#0a66c2}.src.facebook{background:#1463d6}
+.ab{display:flex;gap:16px;align-items:center;padding:10px 0 8px}
+.ab img{width:190px;height:107px;object-fit:cover;border-radius:14px;flex:none}
+.ab .dt{margin:0 0 8px;font-size:13px;color:var(--mut)}.ab .btn{padding:8px 18px;font-size:14px}
+.ab .med{margin:0 0 10px;padding:8px 12px;border-radius:14px;background:#fff4d6;color:#5c4400;font-size:13px;line-height:1.5}
+@media(max-width:600px){.art.g{padding:8px 12px}.art summary{flex-wrap:wrap;gap:6px 10px!important}.art .t{order:3;flex-basis:100%}.ab{flex-direction:column;align-items:flex-start}.ab img{width:100%;height:140px}}
 """
 
 JS = r"""
@@ -414,14 +428,16 @@ def body(l,p):
     if p=="courses":
         return h+"".join(f'<details class="g" id="c{n}"><summary>{E(t[l])}</summary><p><b>{u("syllabus",l)}</b></p><ol>'+"".join(f"<li>{E(T(m)[l])}</li>" for m in ms)+f'</ol><a class="btn" href="{book}?topic={quote(t["en"])}">{u("book",l)}</a></details>' for n,(t,ms) in enumerate(COURSES))
     if p=="articles":
-        pl=f'''<section class="g box pl"><h2>{u("videos",l)}</h2><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list={PLAYLIST}" title="{u("videos",l)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>{u("vhint",l)}</p><a class="btn gold" href="https://www.youtube.com/playlist?list={PLAYLIST}" target="_blank" rel="noopener">▶ {u("yt",l)}</a></section>'''
         c=""
         for v,t,d in ARTICLES:
-            if not v: continue  # cards appear once a video ID is filled in
-            m=f'<img class="thumb" loading="lazy" width="480" height="360" src="https://i.ytimg.com/vi/{E(v)}/hqdefault.jpg" alt="">' if v else '<div class="thumb">▶</div>'
-            tag,at=("a",f' href="https://www.youtube.com/watch?v={E(v)}" target="_blank" rel="noopener"') if v else ("div","")
-            c+=f'<{tag} class="g card"{at}>{m}<h3>{E(t)}</h3><p>{E(d)}</p>{'<p class="med">⚕️ '+u("med",l)+'</p>' if v in ("yss26dP2ZnQ","4YLB0ZEKSmI") else ''}</{tag}>'
-        return h+(f'<div class="grid vids">{c}</div>' if c else "")
+            if not v: continue
+            yt=not v.startswith("http")
+            link=f"https://www.youtube.com/watch?v={v}" if yt else v
+            src="YouTube" if yt or "youtu" in v else "LinkedIn" if "linkedin." in v else "Facebook" if "facebook." in v or "fb." in v else "Article"
+            img=f'<img loading="lazy" width="240" height="135" src="https://i.ytimg.com/vi/{E(v)}/mqdefault.jpg" alt="">' if yt else ""
+            med=f'<p class="med">⚕️ {u("med",l)}</p>' if v in ("yss26dP2ZnQ","4YLB0ZEKSmI") else ""
+            c+=f'''<details class="g art"><summary><span class="src {src.lower()}">{src}</span><span class="t">{E(t)}</span></summary><div class="ab">{img}<div><p class="dt">{E(d)}</p>{med}<a class="btn" href="{E(link)}" target="_blank" rel="noopener">{u("watch" if src=="YouTube" else "read",l)} {src if src!="Article" else ""}</a></div></div></details>'''
+        return h+f'<div class="arts">{c}</div>'
     if p=="contact":
         t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
