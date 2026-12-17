@@ -139,6 +139,48 @@ BD = [("👂",T("Someone to listen, with no advice unless you ask|ඔබ ඉල�
 ("💻",T("Video or voice counselling from home|නිවසේ සිට වීඩියෝ හෝ හඬ උපදේශනය|வீட்டிலிருந்தே காணொளி அல்லது குரல் ஆலோசனை")),
 ("📊",T("Structured psychological assessments|ක්‍රමවත් මනෝවිද්‍යාත්මක ඇගයීම්|முறைசார் உளவியல் மதிப்பீடுகள்")),
 ("🎓",T("Workshops and courses for individuals and groups|පුද්ගලයන්ට සහ කණ්ඩායම්වලට වැඩමුළු සහ පාඨමාලා|தனிநபர், குழுக்களுக்கான பட்டறைகள், பாடநெறிகள்"))]
+LISTEN = [T(x) for x in [
+"Active Listening Sessions|ක්‍රියාකාරී සවන්දීමේ සැසි|செயலூக்கமான செவிமடுப்பு அமர்வுகள்",
+"Our active listening service offers structured, one-on-one emotional support for individuals who need a dedicated space to talk through daily stressors, personal challenges, or overwhelming thoughts.|දෛනික ආතතීන්, පෞද්ගලික අභියෝග හෝ දරාගැනීමට අපහසු සිතුවිලි ගැන කතා කිරීමට වෙන්වූ තැනක් අවශ්‍ය අයට, අපගේ ක්‍රියාකාරී සවන්දීමේ සේවාව ක්‍රමවත්, තනි පුද්ගල චිත්තවේගීය සහාය ලබාදෙයි.|அன்றாட அழுத்தங்கள், தனிப்பட்ட சவால்கள் அல்லது சமாளிக்கக் கடினமான எண்ணங்கள் பற்றிப் பேச ஓர் இடம் தேவைப்படுவோருக்கு, எமது செவிமடுப்புச் சேவை முறையான, தனிநபர் உணர்வுசார் ஆதரவை வழங்குகிறது.",
+"Rather than jumping straight into problem-solving, these sessions focus on deep, attentive listening, clarifying your core concerns, and helping you feel grounded and understood.|කෙළින්ම ගැටලු විසඳීමට යනවා වෙනුවට, මෙම සැසි ගැඹුරින් හා අවධානයෙන් සවන්දීම, ඔබේ ප්‍රධාන කනස්සල්ල පැහැදිලි කරගැනීම සහ ඔබට සන්සුන් බවක් හා තේරුම්ගත් බවක් දැනීමට උපකාර කිරීම කෙරෙහි අවධානය යොමු කරයි.|உடனடியாகத் தீர்வுக்குச் செல்வதை விட, இந்த அமர்வுகள் ஆழ்ந்த கவனத்துடன் கேட்பது, உங்கள் முக்கிய கவலைகளைத் தெளிவுபடுத்துவது, நீங்கள் அமைதியாகவும் புரிந்துகொள்ளப்பட்டதாகவும் உணர உதவுவது ஆகியவற்றில் கவனம் செலுத்துகின்றன.",
+"Ideal for|වඩාත් සුදුසු වන්නේ|இவற்றுக்கு ஏற்றது",
+"Processing work, family, or relationship stress|රැකියාව, පවුල හෝ සබඳතා ආශ්‍රිත ආතතිය තේරුම්ගැනීම|வேலை, குடும்பம் அல்லது உறவு சார்ந்த அழுத்தத்தைக் கையாளுதல்",
+"Talking through major decisions or life changes|ප්‍රධාන තීරණ හෝ ජීවිතයේ වෙනස්කම් ගැන කතාකිරීම|முக்கிய முடிவுகள் அல்லது வாழ்க்கை மாற்றங்கள் பற்றிப் பேசுதல்",
+"Finding emotional relief when you feel isolated or unheard|තනිවී හෝ කිසිවකු සවන් නොදෙන බව දැනෙන විට මානසික සහනයක් ලබාගැනීම|தனிமையாகவோ யாரும் கேட்பதில்லை என்றோ உணரும்போது மன ஆறுதல் பெறுதல்"]]
+SPECIAL = T("School for Special Needs|විශේෂ අවශ්‍යතා සහිත දරුවන් සඳහා පාසල|விசேட தேவையுடைய பிள்ளைகளுக்கான பாடசாலை")
+AGES = T("Age 5 to 12|වයස අවුරුදු 5 සිට 12 දක්වා|வயது 5 முதல் 12 வரை")
+PROGRAMMES = [
+("☀️", T("Morning Development Programme|උදෑසන සංවර්ධන වැඩසටහන|காலை மேம்பாட்டுத் திட்டம்"), T("Learning, Therapy & Holistic Development|ඉගෙනීම, චිකිත්සාව සහ සමස්ත සංවර්ධනය|கற்றல், சிகிச்சை மற்றும் முழுமையான வளர்ச்சி"), [
+"Academic Learning and Educational Readiness|අධ්‍යයන ඉගෙනීම සහ අධ්‍යාපනික සූදානම|கல்விக் கற்றலும் கல்விக்கான ஆயத்தமும்",
+"Cognitive Skills and Executive Function Development|සංජානන කුසලතා සහ විධායක ක්‍රියාකාරිත්ව සංවර්ධනය|அறிவாற்றல் திறன்களும் நிர்வாகச் செயற்பாட்டு வளர்ச்சியும்",
+"Emotional Awareness and Self-Regulation|චිත්තවේග දැනුවත්භාවය සහ ස්වයං පාලනය|உணர்வு விழிப்புணர்வும் சுய ஒழுங்குபடுத்தலும்",
+"Language, Communication and Social Interaction|භාෂාව, සන්නිවේදනය සහ සමාජ අන්තර්ක්‍රියා|மொழி, தொடர்பாடல் மற்றும் சமூக ஊடாட்டம்",
+"Fine and Gross Motor Development|සියුම් සහ දළ චාලක සංවර්ධනය|நுண் மற்றும் பெரும் இயக்கத்திறன் வளர்ச்சி",
+"Sensory Awareness and Integration|සංවේදන දැනුවත්භාවය සහ ඒකාබද්ධතාව|புலன் விழிப்புணர்வும் ஒருங்கிணைப்பும்",
+"Anxiety Management and Fear Reduction|කාංසාව කළමනාකරණය සහ බිය අඩුකිරීම|பதகளிப்பு முகாமையும் பயத்தைக் குறைத்தலும்",
+"Play-Based Learning and Imitation Skills|ක්‍රීඩා පාදක ඉගෙනීම සහ අනුකරණ කුසලතා|விளையாட்டு வழிக் கற்றலும் பின்பற்றும் திறன்களும்",
+"Independent Living and Everyday Life Skills|ස්වාධීන ජීවනය සහ එදිනෙදා ජීවන කුසලතා|சுயாதீன வாழ்வும் அன்றாட வாழ்க்கைத் திறன்களும்",
+"Creativity, Imagination and Pretend Play|නිර්මාණශීලීත්වය, පරිකල්පනය සහ මවාපාන ක්‍රීඩා|படைப்பாற்றல், கற்பனை மற்றும் பாவனை விளையாட்டு",
+"Positive Behaviour Development and Support|ධනාත්මක චර්යා සංවර්ධනය සහ සහාය|நேர்மறை நடத்தை வளர்ச்சியும் ஆதரவும்",
+"Healthy Eating and Feeding Skills|සෞඛ්‍ය සම්පන්න ආහාර පුරුදු සහ ආහාර ගැනීමේ කුසලතා|ஆரோக்கியமான உணவும் உண்ணும் திறன்களும்",
+"Personal Hygiene and Toileting Independence|පෞද්ගලික සනීපාරක්ෂාව සහ ස්වාධීනව වැසිකිළි භාවිතය|தனிநபர் சுகாதாரமும் சுயாதீன கழிப்பறைப் பயன்பாடும்",
+"Identifying and Overcoming Learning Difficulties|ඉගෙනුම් දුෂ්කරතා හඳුනාගැනීම සහ ජයගැනීම|கற்றல் இடர்பாடுகளைக் கண்டறிந்து வெல்லுதல்",
+"Personalised Learning Plans Based on Family Priorities|පවුලේ ප්‍රමුඛතා අනුව පුද්ගලීකරණය කළ ඉගෙනුම් සැලසුම්|குடும்ப முன்னுரிமைகளுக்கேற்ற தனிப்பட்ட கற்றல் திட்டங்கள்",
+"Physical Fitness and Recreational Development – Swimming, Cycling and Badminton|ශාරීරික යෝග්‍යතාව සහ විනෝදාත්මක සංවර්ධනය – පිහිනීම, බයිසිකල් පැදීම සහ බැඩ්මින්ටන්|உடற்தகுதியும் பொழுதுபோக்கு வளர்ச்சியும் – நீச்சல், துவிச்சக்கர வண்டி ஓட்டம், பூப்பந்து"]),
+("🌤️", T("Afternoon Development Programme|දහවල් සංවර්ධන වැඩසටහන|பிற்பகல் மேம்பாட்டுத் திட்டம்"), T("Therapeutic Support, Social Growth & Life Skills|චිකිත්සක සහාය, සමාජ වර්ධනය සහ ජීවන කුසලතා|சிகிச்சை ஆதரவு, சமூக வளர்ச்சி மற்றும் வாழ்க்கைத் திறன்கள்"), [
+"Educational Support and Academic Progress|අධ්‍යාපනික සහාය සහ අධ්‍යයන ප්‍රගතිය|கல்வி ஆதரவும் கல்வி முன்னேற்றமும்",
+"Emotional Development and Self-Control|චිත්තවේග සංවර්ධනය සහ ආත්ම පාලනය|உணர்வு வளர்ச்சியும் சுயகட்டுப்பாடும்",
+"Speech, Language and Communication Enhancement|කථනය, භාෂාව සහ සන්නිවේදනය දියුණු කිරීම|பேச்சு, மொழி மற்றும் தொடர்பாடல் மேம்பாடு",
+"Social Interaction and Relationship Building|සමාජ අන්තර්ක්‍රියා සහ සබඳතා ගොඩනැගීම|சமூக ஊடாட்டமும் உறவுகளைக் கட்டியெழுப்புதலும்",
+"Integrated Therapy Services – Physiotherapy, Occupational Therapy and Sensory Integration|ඒකාබද්ධ චිකිත්සක සේවා – භෞත චිකිත්සාව, වෘත්තීය චිකිත්සාව සහ සංවේදන ඒකාබද්ධතාව|ஒருங்கிணைந்த சிகிச்சைச் சேவைகள் – உடற்பயிற்சி சிகிச்சை, தொழில்வழிச் சிகிச்சை, புலன் ஒருங்கிணைப்பு",
+"Personal Independence and Self-Care Development|පෞද්ගලික ස්වාධීනත්වය සහ ස්වයං රැකවරණ සංවර්ධනය|தனிநபர் சுயாதீனமும் சுய பராமரிப்பு வளர்ச்சியும்",
+"Physical Coordination and Movement Skills|ශාරීරික සම්බන්ධීකරණය සහ චලන කුසලතා|உடல் ஒருங்கிணைப்பும் அசைவுத் திறன்களும்",
+"Building Confidence and Managing Fears|ආත්ම විශ්වාසය ගොඩනැගීම සහ බිය කළමනාකරණය|தன்னம்பிக்கையை வளர்த்தலும் பயங்களைக் கையாளுதலும்",
+"Positive Behaviour and Behavioural Support Strategies|ධනාත්මක චර්යාව සහ චර්යා සහාය ක්‍රමෝපායන්|நேர்மறை நடத்தையும் நடத்தை ஆதரவு உத்திகளும்",
+"Attention, Concentration and Task Engagement|අවධානය, සාන්ද්‍රණය සහ කාර්යයන්හි නිරතවීම|கவனம், ஒருமுகப்படுத்தல் மற்றும் பணியில் ஈடுபாடு",
+"Recreational Learning and Enrichment – Badminton, Cycling, Interactive Games and Structured Play|විනෝදාත්මක ඉගෙනීම – බැඩ්මින්ටන්, බයිසිකල් පැදීම, අන්තර්ක්‍රියාකාරී ක්‍රීඩා සහ ව්‍යුහගත ක්‍රීඩා|பொழுதுபோக்குக் கற்றல் – பூப்பந்து, துவிச்சக்கர வண்டி ஓட்டம், ஊடாடும் விளையாட்டுகள், கட்டமைக்கப்பட்ட விளையாட்டு",
+"Individualised Development Goals and Personalised Support|පුද්ගලීකරණය කළ සංවර්ධන ඉලක්ක සහ සහාය|தனிப்பட்ட வளர்ச்சி இலக்குகளும் தனிப்பயன் ஆதரவும்"]),
+]
 PAGES = ["home","services","appointments","topics","courses","articles","contact"]
 E = html.escape
 def fn(p): return "index.html" if p=="home" else p+".html"
@@ -353,6 +395,21 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .ab .dt{margin:0 0 8px;font-size:13px;color:var(--mut)}.ab .btn{padding:8px 18px;font-size:14px}
 .ab .med{margin:0 0 10px;padding:8px 12px;border-radius:14px;background:#fff4d6;color:#5c4400;font-size:13px;line-height:1.5}
 @media(max-width:600px){.art.g{padding:8px 12px}.art summary{flex-wrap:wrap;gap:6px 10px!important}.art .t{order:3;flex-basis:100%}.ab{flex-direction:column;align-items:flex-start}.ab img{width:100%;height:140px}}
+.sp{margin-top:34px;scroll-margin-top:100px}.sp h2{margin:0 0 6px;font-size:1.6rem}
+.age{width:fit-content;margin:0 auto 16px;padding:5px 18px;border-radius:99px;background:var(--acc);color:#fff;font-size:14px;font-weight:600}
+.prog.g{border-radius:26px;margin:12px 0}.prog summary{justify-content:flex-start!important}.prog summary:after{margin-left:auto}
+.prog summary .ic{width:48px;height:48px;border-radius:17px;margin:0;font-size:24px;flex:none}
+.prog summary b,.prog summary small{display:block;line-height:1.4}.prog summary small{font-weight:400;font-size:13.5px;color:var(--mut)}
+.prog ol{list-style:none;counter-reset:p;margin:14px 0 6px;padding:0;display:grid;gap:9px;grid-template-columns:1fr 1fr}
+.prog li{counter-increment:p;display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622;font-size:14.5px;line-height:1.45}
+.prog li:before{content:counter(p);flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#c1f2fe;color:#124856;font-weight:600;font-size:13px}
+.spb{text-align:center;margin-top:16px}
+@media(max-width:800px){.prog ol{grid-template-columns:1fr}.prog.g{padding:14px}}
+.ls{margin:14px 0 0;padding:24px 28px}.ls p{margin:0 0 12px}.ls h3{margin:6px 0 12px;font-size:1.1rem}
+.ls ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+.ls li{padding:12px 14px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622;font-size:14.5px;line-height:1.5}
+.ls li:before{content:"✓";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#c1f2fe;color:#124856;font-weight:600;margin-bottom:8px}
+@media(max-width:800px){.ls{padding:18px}.ls ul{grid-template-columns:1fr}}
 """
 
 JS = r"""
@@ -424,7 +481,11 @@ def body(l,p):
         out=h+f'<p class="lead sub">{u("topicsub",l)}</p><div class="tf"><input id="tf" type="search" placeholder="{u("filter",l)}" aria-label="{u("filter",l)}"><p id="tn" hidden>{u("noresult",l)}</p></div><div class="tg">'
         for ico_,(g,items) in zip(["🧩","🌿","🤝","✨"],TOPICS):
             out+=f'<section class="g box"><h2><span class="ic">{ico_}</span>{E(g[l])}</h2><div class="chips">'+"".join(f'<a href="{book}?topic={quote(T(x)["en"])}" data-k="{E(x.lower())}">{E(T(x)[l])}</a>' for x in items)+'</div></section>'
-        return out+f'</div><p class="lead sub" style="margin-top:22px">{u("disc",l)}</p>'
+        sp="".join(f'<details class="g prog"><summary><span class="ic">{i_}</span><span><b>{E(t[l])}</b><small>{E(st[l])}</small></span></summary><ol>'+"".join(f'<li>{E(T(x)[l])}</li>' for x in xs)+'</ol></details>' for i_,t,st,xs in PROGRAMMES)
+        L_=[E(x[l]) for x in LISTEN]
+        out+=f'</div><section class="sp" id="listening"><h2>👂 {L_[0]}</h2><div class="g box ls"><p>{L_[1]}</p><p>{L_[2]}</p><h3>{L_[3]}</h3><ul>'+"".join(f"<li>{x}</li>" for x in L_[4:])+f'</ul><p class="spb"><a class="btn" href="{book}?topic={quote(LISTEN[0]["en"])}">{u("book",l)}</a></p></div>'
+        out+=f'</section><section class="sp" id="special"><h2>🏫 {E(SPECIAL[l])}</h2><p class="age">{E(AGES[l])}</p>{sp}<p class="spb"><a class="btn" href="{book}?topic={quote(SPECIAL["en"])}">{u("book",l)}</a></p></section>'
+        return out+f'<p class="lead sub" style="margin-top:22px">{u("disc",l)}</p>'
     if p=="courses":
         return h+"".join(f'<details class="g" id="c{n}"><summary>{E(t[l])}</summary><p><b>{u("syllabus",l)}</b></p><ol>'+"".join(f"<li>{E(T(m)[l])}</li>" for m in ms)+f'</ol><a class="btn" href="{book}?topic={quote(t["en"])}">{u("book",l)}</a></details>' for n,(t,ms) in enumerate(COURSES))
     if p=="articles":
@@ -457,6 +518,8 @@ def page(l,p):
         graph+=[{"@type":"Course","name":t[l],"description":", ".join(T(m)[l] for m in ms),"provider":{"@id":SITE_URL+"/#org"}} for t,ms in COURSES]
     ld=json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False).replace("<","\\u003c")
     idx=[[U[x][l],fn(x)] for x in PAGES]+[[t[l],f"services.html#s{n}"] for n,(_,t,_d) in enumerate(SERVICES)]+[[T(x)[l],"topics.html"] for _,xs in TOPICS for x in xs]+[[t[l],f"courses.html#c{n}"] for n,(t,_) in enumerate(COURSES)]
+    idx.append([LISTEN[0][l],"topics.html#listening"])
+    idx.append([SPECIAL[l],"topics.html#special"])
     cfg=json.dumps({"idx":idx,"wa":WA,"mail":EMAIL,"none":U["noresult"][l]},ensure_ascii=False).replace("<","\\u003c")
     nav="".join(f'<li><a href="{fn(x)}"{" aria-current=page" if x==p else ""}>{u(x,l)}</a></li>' for x in PAGES)
     def rel(k):
