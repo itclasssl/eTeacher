@@ -8,17 +8,17 @@ SITE_URL = "https://YOUR-USERNAME.github.io/YOUR-REPO"   # no trailing slash
 BRAND    = "Amithafz Psychology"
 WA       = "94729622034"
 PHONE    = "072 962 2034"
-EMAIL    = "hello@example.com"
+EMAIL    = "hello@amithafz.com"
 SOCIAL   = {"Facebook": "https://facebook.com/", "Instagram": "https://instagram.com/",
             "YouTube": "https://youtube.com/", "TikTok": "https://tiktok.com/", "LinkedIn": "https://linkedin.com/"}
 TEAM = [  # name, role, qualifications, languages
- ("Amithafz", "Counsellor", "Add qualifications and registration details", "English, සිංහල, தமிழ்"),
+ ("Amithafz", "Counsellor", "MSc in Psychology Counselling", "English, සිංහල, தமிழ்"),
  ("Counsellor Name", "Psychological Counsellor", "Add qualifications", "English, සිංහල"),
  ("Counsellor Name", "Educational Counsellor", "Add qualifications", "English, தமிழ்"),
 ]
 SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
- ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "4.00 PM – 8.00 PM"),
- ("Saturday|සෙනසුරාදා|சனி", "9.00 AM – 5.00 PM"),
+ ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "8.00 AM – 11.00 AM"),
+ ("Saturday|සෙනසුරාදා|சனி", "8.00 AM – 1.00 PM"),
  ("Sunday|ඉරිදා|ஞாயிறு", "By appointment|හමුවීම් මගින්|முன்பதிவின் மூலம்"),
 ]
 PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
@@ -38,6 +38,11 @@ ARTICLES = [  # (link, title, date). Newest first. link = YouTube video ID, or a
  ('L5UJ_CQIdI4', 'What is an informative illustration? கெஸ்டால்ட் உளவியலி Gestalt Psychology in Tamil Day3', 'Jul 20, 2026'),
  ('JGh0GlEnGJs', 'What is Psychoanalysis? Theory Explained for Beginners in Tamil பிராய்டும்_நனவிலி_மனமும்', 'Jul 19, 2026'),
  ('BamV_zkljVQ', 'What Is Behaviorism in Tamil நடத்தைவியல்_அறிமுகம் Day 01', 'Jul 16, 2026'),
+ ('https://www.linkedin.com/pulse/we-have-eyes-do-seek-knowledge-living-blindness-sajeeha-fayaz-ito6c/', 'If We Have Eyes but Do Not Seek Knowledge, Are We Not Living in Blindness?', '6 min read', 'The Gap Between Education and Knowledge – What Are We Really Seeking? Academic qualifications are growing, but is the pursuit of knowledge growing too?…'),
+ ('https://www.linkedin.com/pulse/search-happiness-journey-towards-inner-peace-sajeeha-fayaz-ktsoc/', 'The Search for Happiness or the Journey Towards Inner Peace?', '5 min read', 'A psychological perspective on what truly makes life meaningful. In life, many of us spend years searching for happiness. We believe that happiness will arrive when we earn more money, achieve a higher…'),
+ ('https://www.linkedin.com/pulse/beyond-menstruation-overlooked-psychological-impact-phase-fayaz-hvx2c/', 'Beyond Menstruation: The Overlooked Psychological Impact of the Premenstrual Phase', '6 min read', "Understanding PMS, PMDD and women's emotional wellbeing. When we talk about menstruation, what usually comes to mind? Physical discomfort, abdominal cramps, bleeding, headaches and fatigue. But there is…"),
+ ('https://www.linkedin.com/pulse/three-education-philosophies-one-future-we-raising-academic-fayaz-fpqkc/', 'Three Education Philosophies, One Future: Are We Raising Academic Competitors, Happy Learners or Psychologically Resilient Thinkers?', '8 min read', "A global perspective on children's cognitive development and psychological well-being. Imagine three children growing up in three different…"),
+ ('https://www.linkedin.com/pulse/women-were-already-empowered-ancient-times-so-why-we-still-fayaz-xd7qc/', 'Women Were Already Empowered in Ancient Times… So Why Are We Still Talking About Women Empowerment?', '6 min read', "Ancient women were leaders, scholars, entrepreneurs and protectors. What changed in our society? Today, we frequently hear discussions about women's empowerment. Women should be educated. Women should…"),
 ]
 # ==================================================================
 
@@ -94,6 +99,10 @@ U = {k: T(v) for k, v in {
 "med":"Don't stop or change prescribed medication without talking to your doctor.|ඔබේ වෛද්‍යවරයා සමඟ කතා නොකර නියම කළ ඖෂධ නවත්වන්න හෝ වෙනස් කරන්න එපා.|உங்கள் மருத்துவரிடம் பேசாமல், பரிந்துரைக்கப்பட்ட மருந்துகளை நிறுத்தவோ மாற்றவோ வேண்டாம்.",
 "watch":"Watch on|නරඹන්න:|பார்க்க:",
 "read":"Read on|කියවන්න:|படிக்க:",
+"all":"All|සියල්ල|அனைத்தும்",
+"other":"Other|වෙනත්|பிற",
+"noart":"No articles in this category yet.|මෙම කාණ්ඩයේ තවම ලිපි නැත.|இந்த வகையில் இன்னும் கட்டுரைகள் இல்லை.",
+"readart":"Read article|ලිපිය කියවන්න|கட்டுரையைப் படிக்க",
 "noresult":"No results|ප්‍රතිඵල නැත|முடிவுகள் இல்லை",
 }.items()}
 
@@ -128,9 +137,15 @@ COURSES = [  # category, syllabus modules
 (T("Workplace Wellbeing|සේවා ස්ථාන යහපැවැත්ම|பணியிட நல்வாழ்வு"),["Stress management|ආතති කළමනාකරණය|மன அழுத்த முகாமை","Burnout prevention|දැඩි වෙහෙස වැළැක්වීම|அதிசோர்வு தடுப்பு","Emotional intelligence|චිත්තවේගීය බුද්ධිය|உணர்வுசார் நுண்ணறிவு"]),
 ]
 
-SLIDES = [T("A calm space to be heard|ඔබට සවන්දෙන සන්සුන් තැනක්|உங்களைக் கேட்க ஓர் அமைதியான இடம்"),
-T("Heal at your own pace|ඔබේම වේගයෙන් සුවපත් වන්න|உங்கள் வேகத்தில் குணமடையுங்கள்"),
-T("Stronger relationships, lighter days|ශක්තිමත් සබඳතා, සැහැල්ලු දවස්|வலுவான உறவுகள், இலகுவான நாட்கள்")]
+SLIDES = [
+(T("Active Listening Sessions|ක්‍රියාකාරී සවන්දීමේ සැසි|செயலூக்கமான செவிமடுப்பு அமர்வுகள்"),
+ T("One-on-one emotional support where you are heard first, before any problem-solving.|ගැටලු විසඳීමට පෙර ඔබට පළමුව සවන්දෙන තනි පුද්ගල චිත්තවේගීය සහාය.|தீர்வுக்குச் செல்லும் முன் முதலில் உங்களைக் கேட்கும் தனிநபர் உணர்வுசார் ஆதரவு."),"topics.html#listening"),
+(T("School for Special Needs|විශේෂ අවශ්‍යතා සහිත දරුවන් සඳහා පාසල|விசேட தேவையுடைய பிள்ளைகளுக்கான பாடசாலை"),
+ T("Morning and afternoon development programmes for children aged 5 to 12.|වයස 5 සිට 12 දක්වා දරුවන් සඳහා උදෑසන සහ දහවල් සංවර්ධන වැඩසටහන්.|5 முதல் 12 வயதுப் பிள்ளைகளுக்கான காலை, பிற்பகல் மேம்பாட்டுத் திட்டங்கள்."),"topics.html#special"),
+(T("Online Psychology Classes and Courses|මාර්ගගත මනෝවිද්‍යා පන්ති සහ පාඨමාලා|இணையவழி உளவியல் வகுப்புகளும் பாடநெறிகளும்"),
+ T("Learn psychology and counselling online, with a clear syllabus for every course.|සෑම පාඨමාලාවකටම පැහැදිලි විෂය නිර්දේශයක් සහිතව මනෝවිද්‍යාව සහ උපදේශනය මාර්ගගතව ඉගෙනගන්න.|ஒவ்வொரு பாடநெறிக்கும் தெளிவான பாடத்திட்டத்துடன் உளவியல், ஆலோசனையை இணையவழியில் கற்றுக்கொள்ளுங்கள்."),"courses.html"),
+]
+HOMEDESC = T("Active Listening Sessions, School for Special Needs (age 5 to 12), online psychology classes and courses, and counselling in English, Sinhala and Tamil.|ක්‍රියාකාරී සවන්දීමේ සැසි, විශේෂ අවශ්‍යතා පාසල (වයස 5-12), මාර්ගගත මනෝවිද්‍යා පන්ති සහ පාඨමාලා, ඉංග්‍රීසි, සිංහල, දෙමළ උපදේශනය.|செயலூக்கமான செவிமடுப்பு அமர்வுகள், விசேட தேவைகள் பாடசாலை (வயது 5-12), இணையவழி உளவியல் வகுப்புகள், பாடநெறிகள், ஆங்கிலம், சிங்களம், தமிழில் ஆலோசனை.")
 SUB = T("Confidential counselling in English, Sinhala and Tamil. In person in Sri Lanka or online.|ඉංග්‍රීසි, සිංහල සහ දෙමළ භාෂාවලින් රහසිගත උපදේශනය. ශ්‍රී ලංකාවේදී මුහුණට මුහුණ හෝ මාර්ගගතව.|ஆங்கிலம், சிங்களம், தமிழில் இரகசியமான ஆலோசனை. இலங்கையில் நேரடியாக அல்லது இணையவழியில்.")
 FAQ = [(T("Is counselling confidential?|උපදේශනය රහසිගතද?|ஆலோசனை இரகசியமானதா?"),T("Yes, within professional and legal limits, such as a serious risk to someone's safety. Your counsellor explains these in the first session.|ඔව්, යමෙකුගේ ආරක්ෂාවට බරපතල අවදානමක් වැනි වෘත්තීය සහ නීතිමය සීමාවන්ට යටත්ව. පළමු හමුවේදී මේවා පැහැදිලි කෙරේ.|ஆம், ஒருவரின் பாதுகாப்புக்கு கடுமையான ஆபத்து போன்ற தொழில்முறை, சட்ட வரம்புகளுக்கு உட்பட்டு. முதல் அமர்வில் இவை விளக்கப்படும்.")),
 (T("Can I get counselling online?|මාර්ගගතව උපදේශනය ලබාගත හැකිද?|இணையவழியில் ஆலோசனை பெற முடியுமா?"),T("Yes. Choose Online counselling on the appointment form.|ඔව්. හමුවීම් පෝරමයේ මාර්ගගත උපදේශනය තෝරන්න.|ஆம். சந்திப்புப் படிவத்தில் இணையவழி ஆலோசனையைத் தேர்ந்தெடுங்கள்.")),
@@ -188,6 +203,24 @@ PROGRAMMES = [
 "Recreational Learning and Enrichment – Badminton, Cycling, Interactive Games and Structured Play|විනෝදාත්මක ඉගෙනීම – බැඩ්මින්ටන්, බයිසිකල් පැදීම, අන්තර්ක්‍රියාකාරී ක්‍රීඩා සහ ව්‍යුහගත ක්‍රීඩා|பொழுதுபோக்குக் கற்றல் – பூப்பந்து, துவிச்சக்கர வண்டி ஓட்டம், ஊடாடும் விளையாட்டுகள், கட்டமைக்கப்பட்ட விளையாட்டு",
 "Individualised Development Goals and Personalised Support|පුද්ගලීකරණය කළ සංවර්ධන ඉලක්ක සහ සහාය|தனிப்பட்ட வளர்ச்சி இலக்குகளும் தனிப்பயன் ஆதரவும்"]),
 ]
+WAMSG = T("Hello, I'd like to know more about your counselling services.|ආයුබෝවන්, ඔබගේ උපදේශන සේවා ගැන වැඩි විස්තර දැනගැනීමට කැමතියි.|வணக்கம், உங்கள் ஆலோசனைச் சேவைகள் பற்றி மேலும் அறிய விரும்புகிறேன்.")
+def WAU(l): return f"https://wa.me/{WA}?text={quote(WAMSG[l])}"
+FAQ = [
+(T("What is an Active Listening Session?|ක්‍රියාකාරී සවන්දීමේ සැසියක් යනු කුමක්ද?|செயலூக்கமான செவிமடுப்பு அமர்வு என்றால் என்ன?"),
+ T("A structured one-on-one session where the counsellor listens closely and clarifies your main concerns before any problem-solving, so you feel grounded and understood. It helps with work, family or relationship stress, big decisions and feeling unheard.|ගැටලු විසඳීමට පෙර උපදේශකවරයා ඔබට අවධානයෙන් සවන්දී ඔබේ ප්‍රධාන කනස්සල්ල පැහැදිලි කරගන්නා, ක්‍රමවත් තනි පුද්ගල සැසියකි. රැකියා, පවුල් හෝ සබඳතා ආතතිය, ප්‍රධාන තීරණ සහ කිසිවකු සවන් නොදෙන බව දැනෙන විට එය උපකාරී වේ.|தீர்வுக்குச் செல்லும் முன், ஆலோசகர் உங்களை ஆழ்ந்து கேட்டு உங்கள் முக்கிய கவலைகளைத் தெளிவுபடுத்தும் முறையான தனிநபர் அமர்வு. வேலை, குடும்பம், உறவு அழுத்தம், முக்கிய முடிவுகள், யாரும் கேட்பதில்லை என்ற உணர்வு ஆகியவற்றில் இது உதவும்.")),
+(T("Who can book an Active Listening Session?|ක්‍රියාකාරී සවන්දීමේ සැසියක් වෙන්කරගත හැක්කේ කාටද?|செயலூக்கமான செவிமடுப்பு அமர்வை யார் பதிவு செய்யலாம்?"),
+ T("Anyone who wants a dedicated space to talk. No diagnosis is needed. Choose Listener on the appointment form. This is not an emergency service; if you feel unsafe, use the numbers on the Contact page.|කතා කිරීමට වෙන්වූ තැනක් අවශ්‍ය ඕනෑම කෙනෙකුට; රෝග විනිශ්චයක් අවශ්‍ය නැත. හමුවීම් පෝරමයේ සවන්දෙන්නෙක් තෝරන්න. මෙය හදිසි සේවාවක් නොවේ; ඔබ අනාරක්ෂිත යැයි හැඟේ නම් සම්බන්ධ වන්න පිටුවේ අංක භාවිතා කරන්න.|பேச ஓர் இடம் தேவைப்படும் எவரும்; நோயறிதல் தேவையில்லை. சந்திப்புப் படிவத்தில் செவிமடுப்பவர் என்பதைத் தேர்ந்தெடுங்கள். இது அவசர சேவை அல்ல; பாதுகாப்பற்றதாக உணர்ந்தால் தொடர்பு பக்கத்தில் உள்ள எண்களை அழையுங்கள்.")),
+(T("What is the School for Special Needs?|විශේෂ අවශ්‍යතා සහිත දරුවන් සඳහා පාසල යනු කුමක්ද?|விசேட தேவையுடைய பிள்ளைகளுக்கான பாடசாலை என்றால் என்ன?"),
+ T("A development programme for children with special needs aged 5 to 12. The morning programme covers learning, therapy and holistic development; the afternoon programme covers therapeutic support, social growth and life skills, with personalised goals based on family priorities.|වයස 5 සිට 12 දක්වා විශේෂ අවශ්‍යතා සහිත දරුවන් සඳහා සංවර්ධන වැඩසටහනකි. උදෑසන වැඩසටහන ඉගෙනීම, චිකිත්සාව සහ සමස්ත සංවර්ධනය ආවරණය කරයි; දහවල් වැඩසටහන චිකිත්සක සහාය, සමාජ වර්ධනය සහ ජීවන කුසලතා ආවරණය කරයි. පවුලේ ප්‍රමුඛතා අනුව පුද්ගලීකරණය කළ ඉලක්ක සහිතයි.|5 முதல் 12 வயது வரையிலான விசேட தேவையுடைய பிள்ளைகளுக்கான மேம்பாட்டுத் திட்டம். காலைத் திட்டம் கற்றல், சிகிச்சை, முழுமையான வளர்ச்சியையும்; பிற்பகல் திட்டம் சிகிச்சை ஆதரவு, சமூக வளர்ச்சி, வாழ்க்கைத் திறன்களையும் உள்ளடக்கும்; குடும்ப முன்னுரிமைகளுக்கேற்ற தனிப்பட்ட இலக்குகளுடன்.")),
+(T("What does the School for Special Needs teach and support?|විශේෂ අවශ්‍යතා පාසලේ ඉගැන්වෙන සහ සහාය දෙන දේ මොනවාද?|விசேட தேவைகள் பாடசாலையில் எவை கற்பிக்கப்பட்டு ஆதரிக்கப்படுகின்றன?"),
+ T("Learning readiness, language and communication, emotional regulation, motor and sensory skills, daily living and self-care, positive behaviour support, physiotherapy, occupational therapy and sensory integration, plus swimming, cycling and badminton. See the Topics page for the full list.|ඉගෙනුම් සූදානම, භාෂාව සහ සන්නිවේදනය, චිත්තවේග පාලනය, චාලක සහ සංවේදන කුසලතා, එදිනෙදා ජීවනය සහ ස්වයං රැකවරණය, ධනාත්මක චර්යා සහාය, භෞත චිකිත්සාව, වෘත්තීය චිකිත්සාව, සංවේදන ඒකාබද්ධතාව සහ පිහිනීම, බයිසිකල් පැදීම, බැඩ්මින්ටන්. සම්පූර්ණ ලැයිස්තුව මාතෘකා පිටුවේ බලන්න.|கற்றல் ஆயத்தம், மொழி, தொடர்பாடல், உணர்வு ஒழுங்குபடுத்தல், இயக்கத்திறன், புலன் திறன்கள், அன்றாட வாழ்க்கை, சுய பராமரிப்பு, நேர்மறை நடத்தை ஆதரவு, உடற்பயிற்சி சிகிச்சை, தொழில்வழிச் சிகிச்சை, புலன் ஒருங்கிணைப்பு, மேலும் நீச்சல், துவிச்சக்கர வண்டி, பூப்பந்து. முழுப் பட்டியலைத் தலைப்புகள் பக்கத்தில் பாருங்கள்.")),
+(T("How do I enrol my child in the School for Special Needs?|විශේෂ අවශ්‍යතා පාසලට මගේ දරුවා ඇතුළත් කරන්නේ කෙසේද?|விசேட தேவைகள் பாடசாலையில் என் பிள்ளையை எப்படிச் சேர்ப்பது?"),
+ T(f"Send a request through the appointment form or WhatsApp {PHONE} to discuss your child's needs and the programme that suits them.|හමුවීම් පෝරමය හරහා හෝ {PHONE} අංකයට WhatsApp කර, ඔබේ දරුවාගේ අවශ්‍යතා සහ ගැලපෙන වැඩසටහන ගැන කතා කරන්න.|சந்திப்புப் படிவம் மூலமோ {PHONE} க்கு WhatsApp செய்தோ, உங்கள் பிள்ளையின் தேவைகளையும் பொருத்தமான திட்டத்தையும் பற்றிப் பேசுங்கள்.")),
+(T("Do you offer online psychology classes and courses?|ඔබ මාර්ගගත මනෝවිද්‍යා පන්ති සහ පාඨමාලා පවත්වනවාද?|இணையவழி உளவியல் வகுப்புகளும் பாடநெறிகளும் உள்ளனவா?"),
+ T(f"Yes. Psychology and counselling classes and courses are offered online. The Courses page lists each category with its syllabus; book through Trainings and courses or WhatsApp {PHONE}.|ඔව්. මනෝවිද්‍යා සහ උපදේශන පන්ති සහ පාඨමාලා මාර්ගගතව පවත්වයි. පාඨමාලා පිටුවේ සෑම වර්ගයක්ම විෂය නිර්දේශය සමඟ ඇත; පුහුණු සහ පාඨමාලා තෝරා හෝ {PHONE} අංකයට WhatsApp කර වෙන්කරගන්න.|ஆம். உளவியல், ஆலோசனை வகுப்புகளும் பாடநெறிகளும் இணையவழியில் வழங்கப்படுகின்றன. பாடநெறிகள் பக்கத்தில் ஒவ்வொரு பிரிவும் பாடத்திட்டத்துடன் உள்ளது; பயிற்சிகள் மற்றும் பாடநெறிகள் தேர்ந்தெடுத்து அல்லது {PHONE} க்கு WhatsApp செய்து பதிவு செய்யுங்கள்.")),
+(T("Can I get counselling in Sinhala or Tamil?|සිංහල හෝ දෙමළ භාෂාවෙන් උපදේශනය ලබාගත හැකිද?|சிங்களம் அல்லது தமிழில் ஆலோசனை பெற முடியுமா?"),
+ T("Yes. Sessions, classes and programmes are offered in English, Sinhala and Tamil.|ඔව්. සැසි, පන්ති සහ වැඩසටහන් ඉංග්‍රීසි, සිංහල සහ දෙමළ භාෂාවලින් පවතී.|ஆம். அமர்வுகள், வகுப்புகள், திட்டங்கள் ஆங்கிலம், சிங்களம், தமிழில் வழங்கப்படுகின்றன.")),
+] + FAQ
 PAGES = ["home","services","appointments","topics","courses","articles","contact"]
 E = html.escape
 def fn(p): return "index.html" if p=="home" else p+".html"
@@ -417,6 +450,13 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .ls li{padding:12px 14px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622;font-size:14.5px;line-height:1.5}
 .ls li:before{content:"✓";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#c1f2fe;color:#124856;font-weight:600;margin-bottom:8px}
 @media(max-width:800px){.ls{padding:18px}.ls ul{grid-template-columns:1fr}}
+.nav li a:hover{background:rgba(18,72,86,.12)}
+.nav li a[aria-current]{background:var(--acc);color:#fff;font-weight:600;box-shadow:0 6px 14px -6px rgba(18,72,86,.75),inset 0 1px 0 #ffffff40}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 auto 16px;max-width:900px}
+.tabs button{font:inherit;font-weight:600;cursor:pointer;padding:8px 16px;border-radius:99px;border:1.5px solid var(--acc);background:#ffffffb0;color:var(--acc);display:flex;gap:7px;align-items:center}
+.tabs button i{font-style:normal;font-size:12px;background:#c1f2fe;border-radius:99px;padding:0 8px}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff}.tabs button[aria-pressed=true] i{background:#ffffff30}
+.ex{margin:0 0 12px;font-size:14.5px;line-height:1.6}
 """
 
 JS = r"""
@@ -437,6 +477,9 @@ if(tr){const d=[...document.querySelectorAll('.dots button')],pb=$('#pause'),lab
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{set(true);go(i+ +b.dataset.go)});
  tr.onscroll=()=>{i=Math.round(tr.scrollLeft/tr.clientWidth);d.forEach((b,n)=>b.toggleAttribute('aria-current',n==i))};
  setInterval(()=>p||document.hidden||go(i+1),6000)}
+const tb=document.querySelectorAll('.tabs button');
+tb.forEach(b=>b.onclick=()=>{tb.forEach(x=>x.setAttribute('aria-pressed',x==b));const c=b.dataset.c;let n=0;
+ document.querySelectorAll('.art').forEach(a=>{const ok=c=='all'||a.dataset.c==c;a.hidden=!ok;n+=ok});$('#ae').hidden=!!n});
 const tf=$('#tf');
 if(tf)tf.oninput=()=>{const v=tf.value.trim().toLowerCase();let t=0;
  document.querySelectorAll('.tg section').forEach(s=>{let n=0;s.querySelectorAll('.chips a').forEach(a=>{const ok=a.dataset.k.includes(v);a.hidden=!ok;n+=ok});s.hidden=!n;t+=n});$('#tn').hidden=!!t};
@@ -448,7 +491,7 @@ if(f){const t=new URLSearchParams(location.search).get('topic');if(t)f.message.v
   for(const k of ['name','phone','email','service','date','time','language','message'])if(f[k].value)b.push(k[0].toUpperCase()+k.slice(1)+': '+f[k].value);
   const m=encodeURIComponent(b.join('\n'));
   if(e.submitter.value=='mail')location.href='mailto:'+C.mail+'?subject=Appointment%20request&body='+m;
-  else window.open('https://wa.me/'+C.wa+'?text='+m,'_blank','noopener')}}
+  else location.href='https://wa.me/'+C.wa+'?text='+m}}
 """
 
 def art(i):
@@ -463,8 +506,8 @@ def body(l,p):
     cards=lambda: '<div class="grid">'+"".join(f'<a class="g card" id="s{n}" href="{SVC_LINK.get(n) or book+"?topic="+quote(t["en"])}"><span class="ic">{i}</span><h3>{E(t[l])}</h3><p>{E(d[l])}</p></a>' for n,(i,t,d) in enumerate(SERVICES))+'</div>'
     faq=f'<h2>{u("faq",l)}</h2>'+"".join(f'<details class="g"><summary>{E(a[l])}</summary><p>{E(b[l])}</p></details>' for a,b in FAQ)
     if p=="home":
-        s_="".join(f'<div class="slide"><div class="g hero"><{"h1" if n==0 else "h2"} class="ht">{E(t[l])}</{"h1" if n==0 else "h2"}><p class="lead">{E(SUB[l])}</p><div class="cta"><a class="btn gold" href="{book}">{u("book",l)}</a><a class="btn green" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I_WA}{u("chat",l)}</a></div></div></div>' for n,t in enumerate(SLIDES))
-        d="".join(f'<button aria-label="{n+1}"{" aria-current" if n==0 else ""}></button>' for n in range(3))
+        s_="".join(f'<div class="slide"><div class="g hero"><{"h1" if n==0 else "h2"} class="ht">{E(t[l])}</{"h1" if n==0 else "h2"}><p class="lead">{E(sb[l])}</p><div class="cta"><a class="btn gold" href="{lk}">{u("more",l)}</a><a class="btn green" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}{u("chat",l)}</a></div></div></div>' for n,(t,sb,lk) in enumerate(SLIDES))
+        d="".join(f'<button aria-label="{n+1}"{" aria-current" if n==0 else ""}></button>' for n in range(len(SLIDES)))
         return f'''<section class="car"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="track">{s_}</div><div class="ctl"><button class="rb" data-go="-1" aria-label="Previous">←</button><div class="dots">{d}</div><button class="rb" data-go="1" aria-label="Next">→</button><button class="rb txt" id="pause" data-play="{u("play",l)}">{u("pause",l)}</button></div></section>{faq}'''
     h=f'<h1 style="text-align:center;margin-top:1em">{u(p,l)}</h1>'
     if p=="services": return h+cards()
@@ -496,25 +539,32 @@ def body(l,p):
     if p=="courses":
         return h+"".join(f'<details class="g" id="c{n}"><summary>{E(t[l])}</summary><p><b>{u("syllabus",l)}</b></p><ol>'+"".join(f"<li>{E(T(m)[l])}</li>" for m in ms)+f'</ol><a class="btn" href="{book}?topic={quote(t["en"])}">{u("book",l)}</a></details>' for n,(t,ms) in enumerate(COURSES))
     if p=="articles":
-        c=""
-        for v,t,d in ARTICLES:
+        cats=["YouTube","LinkedIn","Facebook","Other"]
+        c="";cnt={k:0 for k in cats}
+        for a in ARTICLES:
+            v,t,d=a[:3]; ex=a[3] if len(a)>3 else ""
             if not v: continue
             yt=not v.startswith("http")
             link=f"https://www.youtube.com/watch?v={v}" if yt else v
-            src="YouTube" if yt or "youtu" in v else "LinkedIn" if "linkedin." in v else "Facebook" if "facebook." in v or "fb." in v else "Article"
+            cat="YouTube" if yt or "youtu" in v else "LinkedIn" if "linkedin." in v else "Facebook" if ("facebook." in v or "fb.com" in v or "fb.watch" in v) else "Other"
+            cnt[cat]+=1
             img=f'<img loading="lazy" width="240" height="135" src="https://i.ytimg.com/vi/{E(v)}/mqdefault.jpg" alt="">' if yt else ""
             med=f'<p class="med">⚕️ {u("med",l)}</p>' if v in ("yss26dP2ZnQ","4YLB0ZEKSmI") else ""
-            c+=f'''<details class="g art"><summary><span class="src {src.lower()}">{src}</span><span class="t">{E(t)}</span></summary><div class="ab">{img}<div><p class="dt">{E(d)}</p>{med}<a class="btn" href="{E(link)}" target="_blank" rel="noopener">{u("watch" if src=="YouTube" else "read",l)} {src if src!="Article" else ""}</a></div></div></details>'''
-        return h+f'<div class="arts">{c}</div>'
+            exh=f'<p class="ex">{E(ex)}</p>' if ex else ""
+            btn=(u("watch",l)+" YouTube") if cat=="YouTube" else (u("read",l)+" "+cat) if cat!="Other" else u("readart",l)
+            lab=cat if cat!="Other" else U["other"][l]
+            c+=f'<details class="g art" data-c="{cat}"><summary><span class="src {cat.lower()}">{E(lab)}</span><span class="t">{E(t)}</span></summary><div class="ab">{img}<div><p class="dt">{E(d)}</p>{exh}{med}<a class="btn" href="{E(link)}" target="_blank" rel="noopener">{btn}</a></div></div></details>'
+        tabs=f'<button aria-pressed="true" data-c="all">{u("all",l)} <i>{sum(cnt.values())}</i></button>'+"".join(f'<button aria-pressed="false" data-c="{k}">{E(k if k!="Other" else U["other"][l])} <i>{cnt[k]}</i></button>' for k in cats)
+        return h+f'<div class="tabs" role="group">{tabs}</div><div class="arts">{c}<p id="ae" class="lead sub" hidden>{u("noart",l)}</p></div>'
     if p=="contact":
         t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
-        return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="grid">{t}</div></section></div>'''+crisis(l)
+        return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="grid">{t}</div></section></div>'''+crisis(l)
 
 def page(l,p):
     root="../" if l!="en" else ""
     url=f"{SITE_URL}/{path(l,p)}"
-    title=f"{BRAND} | {SLIDES[0][l]}" if p=="home" else f"{U[p][l]} | {BRAND}"
+    title=f"{BRAND} | {SLIDES[0][0][l]}, {SLIDES[1][0][l]}" if p=="home" else f"{U[p][l]} | {BRAND}"
     alt="".join(f'<link rel="alternate" hreflang="{k}" href="{SITE_URL}/{path(k,p)}">' for k in L)+f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path("en",p)}">'
     graph=[{"@type":["ProfessionalService","LocalBusiness"],"@id":SITE_URL+"/#org","name":BRAND,"url":SITE_URL+"/","telephone":"+"+WA,"email":EMAIL,"areaServed":"LK","logo":SITE_URL+"/assets/icon-512.png","image":SITE_URL+"/assets/icon-512.png","sameAs":[h for h in SOCIAL.values() if h.rstrip("/").count("/")>2],"knowsLanguage":L,"description":SUB[l],
       "hasOfferCatalog":{"@type":"OfferCatalog","name":U["services"][l],"itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":t[l],"description":d[l]}} for _,t,d in SERVICES]}},
@@ -535,7 +585,7 @@ def page(l,p):
     langs="".join(f'<a href="{rel(k)}" hreflang="{k}" lang="{k}" title="{LN[k]}"{" aria-current=true" if k==l else ""}>{short[k]}</a>' for k in L)
     ico="".join(f'<a href="{E(h)}" target="_blank" rel="noopener" aria-label="{k}">{I_SOC[k]}</a>' for k,h in SOCIAL.items())
     soc="".join(f'<a href="{E(h)}" target="_blank" rel="noopener">{k}</a>' for k,h in SOCIAL.items())
-    d=E(SUB[l] if p=="home" else f"{U[p][l]} — {SUB[l]}")
+    d=E(HOMEDESC[l] if p=="home" else f"{U[p][l]} — {SUB[l]}")
     return f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; object-src 'none'; base-uri 'none'; form-action 'none'">
@@ -545,7 +595,7 @@ def page(l,p):
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{d}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary">
 <link rel="icon" href="{root}assets/icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="{root}assets/icon-180.png"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#124856"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:site_name" content="{E(BRAND)}"><meta property="og:image" content="{SITE_URL}/assets/share.jpg"><link rel="preload" href="{root}assets/head.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}assets/body.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{root}assets/style.css">
 <script type="application/ld+json">{ld}</script></head><body><div class="orbs"></div>
-<div class="top"><div class="tw"><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I_WA}<span>WhatsApp <b>{PHONE}</b></span></a><a class="ml" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><div class="soc">{ico}</div><div class="langs">{langs}</div></div></div>
+<div class="top"><div class="tw"><a class="wa" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}<span>WhatsApp <b>{PHONE}</b></span></a><a class="ml" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><div class="soc">{ico}</div><div class="langs">{langs}</div></div></div>
 <header class="w"><nav class="g nav"><a class="logo" href="index.html"><img src="{root}assets/logo.webp" width="54" height="54" alt="{E(BRAND)} logo"><span>{E(BRAND.split()[0])}<small>{u("tag",l)}</small></span></a>
 <ul>{nav}</ul><button class="rb sb" aria-label="{u("search",l)}" aria-expanded="false">{I_SEARCH}</button><button class="rb menu" aria-label="Menu" aria-expanded="false">☰</button>
 <div class="s" hidden><input id="q" type="search" placeholder="{u("search",l)}" aria-label="{u("search",l)}"><div id="res" hidden></div></div></nav></header>
@@ -565,5 +615,5 @@ write("assets/style.css",CSS); write("assets/app.js",JS)
 write(".nojekyll","")
 write("robots.txt","User-agent: *\nAllow: /\n\n"+"".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Bingbot"])+f"Sitemap: {SITE_URL}/sitemap.xml\n")
 write("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{SITE_URL}/{path(l,p)}</loc></url>\n" for l in L for p in PAGES)+"</urlset>\n")
-write("llms.txt",f"# {BRAND}\n\n> {SUB['en']}\n\nWhatsApp: +{WA}\nEmail: {EMAIL}\n\n## Services\n"+"".join(f"- {t['en']}: {d['en']}\n" for _,t,d in SERVICES)+"\n## Pages\n"+"".join(f"- [{U[p]['en']}]({SITE_URL}/{path('en',p)})\n" for p in PAGES)+"\n## Crisis support in Sri Lanka\n- 1333 (24/7 crisis line)\n- 1926 (National Mental Health Helpline)\n- 1990 (ambulance)\n")
+write("llms.txt",f"# {BRAND}\n\n> {SUB['en']}\n\nWhatsApp: +{WA}\nEmail: {EMAIL}\n\n## Services\n"+"".join(f"- {t['en']}: {d['en']}\n" for _,t,d in SERVICES)+"\n## Pages\n"+"".join(f"- [{U[p]['en']}]({SITE_URL}/{path('en',p)})\n" for p in PAGES)+"\n## FAQ\n"+"".join(f"- {a['en']} {b['en']}\n" for a,b in FAQ)+"\n## Crisis support in Sri Lanka\n- 1333 (24/7 crisis line)\n- 1926 (National Mental Health Helpline)\n- 1990 (ambulance)\n")
 print("Built", len(L)*len(PAGES), "pages")

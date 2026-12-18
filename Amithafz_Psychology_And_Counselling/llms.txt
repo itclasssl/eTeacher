@@ -3,7 +3,7 @@
 > Confidential counselling in English, Sinhala and Tamil. In person in Sri Lanka or online.
 
 WhatsApp: +94729622034
-Email: hello@example.com
+Email: hello@amithafz.com
 
 ## Services
 - Premarital Counselling: Building a strong foundation for marriage
@@ -27,6 +27,18 @@ Email: hello@example.com
 - [Courses](https://YOUR-USERNAME.github.io/YOUR-REPO/courses.html)
 - [Articles](https://YOUR-USERNAME.github.io/YOUR-REPO/articles.html)
 - [Contact](https://YOUR-USERNAME.github.io/YOUR-REPO/contact.html)
+
+## FAQ
+- What is an Active Listening Session? A structured one-on-one session where the counsellor listens closely and clarifies your main concerns before any problem-solving, so you feel grounded and understood. It helps with work, family or relationship stress, big decisions and feeling unheard.
+- Who can book an Active Listening Session? Anyone who wants a dedicated space to talk. No diagnosis is needed. Choose Listener on the appointment form. This is not an emergency service; if you feel unsafe, use the numbers on the Contact page.
+- What is the School for Special Needs? A development programme for children with special needs aged 5 to 12. The morning programme covers learning, therapy and holistic development; the afternoon programme covers therapeutic support, social growth and life skills, with personalised goals based on family priorities.
+- What does the School for Special Needs teach and support? Learning readiness, language and communication, emotional regulation, motor and sensory skills, daily living and self-care, positive behaviour support, physiotherapy, occupational therapy and sensory integration, plus swimming, cycling and badminton. See the Topics page for the full list.
+- How do I enrol my child in the School for Special Needs? Send a request through the appointment form or WhatsApp 072 962 2034 to discuss your child's needs and the programme that suits them.
+- Do you offer online psychology classes and courses? Yes. Psychology and counselling classes and courses are offered online. The Courses page lists each category with its syllabus; book through Trainings and courses or WhatsApp 072 962 2034.
+- Can I get counselling in Sinhala or Tamil? Yes. Sessions, classes and programmes are offered in English, Sinhala and Tamil.
+- Is counselling confidential? Yes, within professional and legal limits, such as a serious risk to someone's safety. Your counsellor explains these in the first session.
+- Can I get counselling online? Yes. Choose Online counselling on the appointment form.
+- How do I book? Fill in the appointment form or WhatsApp 072 962 2034.
 
 ## Crisis support in Sri Lanka
 - 1333 (24/7 crisis line)

@@ -220,3 +220,10 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .ls li{padding:12px 14px;border-radius:16px;background:#ffffffb0;border:1px solid #12485622;font-size:14.5px;line-height:1.5}
 .ls li:before{content:"✓";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#c1f2fe;color:#124856;font-weight:600;margin-bottom:8px}
 @media(max-width:800px){.ls{padding:18px}.ls ul{grid-template-columns:1fr}}
+.nav li a:hover{background:rgba(18,72,86,.12)}
+.nav li a[aria-current]{background:var(--acc);color:#fff;font-weight:600;box-shadow:0 6px 14px -6px rgba(18,72,86,.75),inset 0 1px 0 #ffffff40}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 auto 16px;max-width:900px}
+.tabs button{font:inherit;font-weight:600;cursor:pointer;padding:8px 16px;border-radius:99px;border:1.5px solid var(--acc);background:#ffffffb0;color:var(--acc);display:flex;gap:7px;align-items:center}
+.tabs button i{font-style:normal;font-size:12px;background:#c1f2fe;border-radius:99px;padding:0 8px}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff}.tabs button[aria-pressed=true] i{background:#ffffff30}
+.ex{margin:0 0 12px;font-size:14.5px;line-height:1.6}
