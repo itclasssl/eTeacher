@@ -25,6 +25,8 @@ PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
 ARTICLES = [  # (link, title, date). Newest first. link = YouTube video ID, or a full LinkedIn / Facebook / website URL:
  # ('https://www.linkedin.com/pulse/your-article', 'My LinkedIn article', 'Dec 17, 2026'),
  # ('https://www.facebook.com/yourpage/posts/123', 'My Facebook post', 'Dec 17, 2026'),
+ ('XFKUbjhsJKU', 'Positive Thinking மற்றும் Positive Psychology Interventions இடையிலான வேறுபாடு சிறந்தஎதிர்காலம் #tami', 'New video'),
+ ('https://www.linkedin.com/pulse/%E0%AE%A8%E0%AE%B0%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%B1-%E0%AE%89%E0%AE%B3%E0%AE%B5%E0%AE%BF%E0%AE%AF%E0%AE%B2-%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3-positive-psychology-interventions-amithafz-2068c/', 'நேர்மறை உளவியல் தலையீடுகள் (Positive Psychology Interventions): மகிழ்ச்சியான மற்றும் அர்த்தமுள்ள வாழ்க்கையை உருவாக்கும் அறிவியல்', 'New article'),
  ('0uPbB8-DRTI', 'மாதவிடாய் சுழற்சி மற்றும் மனநலம் பெண்களின் உணர்ச்சிப் பயணத்தை | Menstrual Cycle', 'Nov 24, 2026'),
  ('QyF8-quBH7I', 'மன அழுத்தத்தை சமாளிப்பது எப்படி 5 Stress Management Tips in Tamil How to Control Emotion', 'Nov 20, 2026'),
  ('yss26dP2ZnQ', 'மனச்சோர்வுக்கும் குடல் ஆரோக்கியத்திற்கும் என்ன தொடர்பு? | Psychology Tamil Popular Online Resources', 'Nov 14, 2026'),
