@@ -9,8 +9,11 @@ BRAND    = "Amithafz Psychology"
 WA       = "94729622034"
 PHONE    = "072 962 2034"
 EMAIL    = "hello@amithafz.com"
-SOCIAL   = {"Facebook": "https://facebook.com/", "Instagram": "https://instagram.com/",
-            "YouTube": "https://youtube.com/", "TikTok": "https://tiktok.com/", "LinkedIn": "https://linkedin.com/"}
+SOCIAL   = {"Facebook": "https://web.facebook.com/AmithafzPsychologicalandCounsellingServices/",
+            "Instagram": "https://www.instagram.com/itclasssl2/",
+            "YouTube": "https://www.youtube.com/playlist?list=PLDI618nb9deY",
+            "TikTok": "https://www.tiktok.com/@onlinelearningitclassso1",
+            "LinkedIn": "https://www.linkedin.com/in/amithafz-educator-tutor-psychology-ict-digital-marketer-74494a123/"}
 TEAM = [  # name, role, introduction, [(section title, paragraphs (text) or bullet list)]
  ("Sajeeha Fayaz", "Proprietor | Special Needs Teacher | Psychological Counsellor | Lecturer | Life Skills Trainer | Motivational Speaker",
   "Psychology Master's graduate, qualified in Psychological Counselling, with experience in special-needs support, counselling training, psychology teaching and creative education. Passionate about child development, inclusive learning, emotional wellbeing and personal development.",
@@ -56,8 +59,8 @@ TEAM = [  # name, role, introduction, [(section title, paragraphs (text) or bull
       "Committed to continuous learning and holistic personal development"])]),
 ]
 SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
- ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "8.00 AM – 11.00 AM"),
- ("Saturday|සෙනසුරාදා|சனி", "8.00 AM – 1.00 PM"),
+ ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "8.00 AM – 5.00 PM"),
+ ("Saturday|සෙනසුරාදා|சனி", "8.00 AM – 3.00 PM"),
  ("Sunday|ඉරිදා|ஞாயிறு", "By appointment|හමුවීම් මගින්|முன்பதிவின் மூலம்"),
 ]
 PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
@@ -624,6 +627,19 @@ def body(l,p):
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
         return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="profs">{t}</div></section></div>'''+crisis(l)
 
+KEYWORDS = {  # search keywords per page (English); local-language service names are added automatically
+ "home":"Amithafz Psychology, counselling in Sri Lanka, psychologist Sri Lanka, online counselling, mental health support, Tamil counselling, Sinhala counselling, school for special needs, psychology courses",
+ "services":"counselling services Sri Lanka, premarital counselling, marital counselling, psychological counselling, educational counselling, work stress support, active listening",
+ "appointments":"book counselling appointment, online counselling booking, counsellor WhatsApp Sri Lanka, psychological testing",
+ "topics":"anxiety, depression, stress, ADHD, OCD, PTSD, trauma, CBT, mindfulness, special needs programme, active listening",
+ "courses":"psychology courses Sri Lanka, certificate in counselling, online psychology classes, applied psychology, child psychology course",
+ "articles":"psychology articles, mental health videos in Tamil, counselling blog, positive psychology",
+ "contact":"contact counsellor Sri Lanka, Sajeeha Fayaz, Shazna Naushard, psychological counsellor, lecturer, life skills trainer, motivational speaker",
+}
+def keywords(l,p):
+    local=[] if l=="en" else [U[p][l]]+[t[l] for _,t,_d in SERVICES]
+    return ", ".join(dict.fromkeys(KEYWORDS[p].split(", ")+local))
+
 def page(l,p):
     root="../" if l!="en" else ""
     url=f"{SITE_URL}/{path(l,p)}"
@@ -631,7 +647,12 @@ def page(l,p):
     alt="".join(f'<link rel="alternate" hreflang="{k}" href="{SITE_URL}/{path(k,p)}">' for k in L)+f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path("en",p)}">'
     graph=[{"@type":["ProfessionalService","LocalBusiness"],"@id":SITE_URL+"/#org","name":BRAND,"url":SITE_URL+"/","telephone":"+"+WA,"email":EMAIL,"areaServed":"LK","logo":SITE_URL+"/assets/icon-512.png","image":SITE_URL+"/assets/icon-512.png","sameAs":[h for h in SOCIAL.values() if h.rstrip("/").count("/")>2],"knowsLanguage":L,"description":SUB[l],
       "hasOfferCatalog":{"@type":"OfferCatalog","name":U["services"][l],"itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":t[l],"description":d[l]}} for _,t,d in SERVICES]}},
-      {"@type":"WebPage","url":url,"name":title,"inLanguage":l,"about":{"@id":SITE_URL+"/#org"}}]
+      {"@type":"WebPage","url":url,"name":title,"inLanguage":l,"keywords":keywords(l,p),"about":{"@id":SITE_URL+"/#org"}}]
+    graph[0]["openingHoursSpecification"]=[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"15:00"}]
+    if p!="home":
+        graph.append({"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":n+1,"name":U[x][l],"item":f"{SITE_URL}/{path(l,x)}"} for n,x in enumerate(["home",p])]})
+    if p=="contact":
+        graph+=[{"@type":"Person","name":m[0],"jobTitle":m[1].split(" | "),"worksFor":{"@id":SITE_URL+"/#org"},"image":f"{SITE_URL}/assets/{m[0].lower().replace(' ','-')}.webp"} for m in TEAM]
     if p=="home":
         graph.append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":a[l],"acceptedAnswer":{"@type":"Answer","text":b[l]}} for a,b in FAQ]})
     if p=="courses":
@@ -653,7 +674,7 @@ def page(l,p):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{E(title)}</title><meta name="description" content="{d}">
+<title>{E(title)}</title><meta name="description" content="{d}"><meta name="keywords" content="{E(keywords(l,p))}"><meta name="author" content="{E(BRAND)}"><meta name="geo.region" content="LK">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{d}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary">
 <link rel="icon" href="{root}assets/icon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="{root}assets/icon-180.png"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#124856"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:site_name" content="{E(BRAND)}"><meta property="og:image" content="{SITE_URL}/assets/share.jpg"><link rel="preload" href="{root}assets/head.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}assets/body.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{root}assets/style.css">
@@ -678,5 +699,5 @@ write("assets/style.css",CSS); write("assets/app.js",JS)
 write(".nojekyll","")
 write("robots.txt","User-agent: *\nAllow: /\n\n"+"".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Bingbot"])+f"Sitemap: {SITE_URL}/sitemap.xml\n")
 write("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{SITE_URL}/{path(l,p)}</loc></url>\n" for l in L for p in PAGES)+"</urlset>\n")
-write("llms.txt",f"# {BRAND}\n\n> {SUB['en']}\n\nWhatsApp: +{WA}\nEmail: {EMAIL}\n\n## Services\n"+"".join(f"- {t['en']}: {d['en']}\n" for _,t,d in SERVICES)+"\n## Pages\n"+"".join(f"- [{U[p]['en']}]({SITE_URL}/{path('en',p)})\n" for p in PAGES)+"\n## FAQ\n"+"".join(f"- {a['en']} {b['en']}\n" for a,b in FAQ)+"\n## Crisis support in Sri Lanka\n- 1333 (24/7 crisis line)\n- 1926 (National Mental Health Helpline)\n- 1990 (ambulance)\n")
+write("llms.txt",f"# {BRAND}\n\n> {SUB['en']}\n\nWhatsApp: +{WA}\nEmail: {EMAIL}\n"+"".join(f"{k}: {v}\n" for k,v in SOCIAL.items())+"\n## Hours\n"+"".join(f"- {T(d)['en']}: {T(v)['en'] if '|' in v else v}\n" for d,v in SLOTS)+"\n## Team\n"+"".join(f"- {m[0]}: {m[1]}\n" for m in TEAM)+"\n## Services\n"+"".join(f"- {t['en']}: {d['en']}\n" for _,t,d in SERVICES)+"\n## Pages\n"+"".join(f"- [{U[p]['en']}]({SITE_URL}/{path('en',p)})\n" for p in PAGES)+"\n## FAQ\n"+"".join(f"- {a['en']} {b['en']}\n" for a,b in FAQ)+"\n## Crisis support in Sri Lanka\n- 1333 (24/7 crisis line)\n- 1926 (National Mental Health Helpline)\n- 1990 (ambulance)\n")
 print("Built", len(L)*len(PAGES), "pages")
