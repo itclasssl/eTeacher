@@ -11,10 +11,49 @@ PHONE    = "072 962 2034"
 EMAIL    = "hello@amithafz.com"
 SOCIAL   = {"Facebook": "https://facebook.com/", "Instagram": "https://instagram.com/",
             "YouTube": "https://youtube.com/", "TikTok": "https://tiktok.com/", "LinkedIn": "https://linkedin.com/"}
-TEAM = [  # name, role, qualifications, languages
- ("Amithafz", "Counsellor", "MSc in Psychology Counselling", "English, සිංහල, தமிழ்"),
- ("Counsellor Name", "Psychological Counsellor", "Add qualifications", "English, සිංහල"),
- ("Counsellor Name", "Educational Counsellor", "Add qualifications", "English, தமிழ்"),
+TEAM = [  # name, role, introduction, [(section title, paragraphs (text) or bullet list)]
+ ("Sajeeha Fayaz", "Proprietor | Special Needs Teacher | Psychological Counsellor | Lecturer | Life Skills Trainer | Motivational Speaker",
+  "Psychology Master's graduate, qualified in Psychological Counselling, with experience in special-needs support, counselling training, psychology teaching and creative education. Passionate about child development, inclusive learning, emotional wellbeing and personal development.",
+  [("Relevant skills", ["Peer / Online Listener and Well-being Coach",
+                        "Special-needs support, child-centred learning and behavioural observation",
+                        "Emotional regulation and communication support",
+                        "Art, craft, painting and creative activities",
+                        "Classroom support and lesson preparation",
+                        "Parent communication and teamwork"]),
+   ("Professional experience", ["Special Needs Therapist – Ceylon Steps Rehabilitation Center",
+                                "Online Lecturer in Psychology – Orinsto Institute",
+                                "Trainee Counsellor – Mindsight Psychological Services",
+                                "Psychology Intern – Psychology Life Center",
+                                "Proprietor / Creative Activities Facilitator – Amithafz Education"]),
+   ("Education", ["MSc in Psychological Counselling / Counselling Psychology – Girne American University",
+                  "BSc in General Psychology – Girne American University",
+                  "HND in General Psychology – Colombo Institute of Research and Psychology"]),
+   ("Languages", "Tamil, English and Sinhala")]),
+ ("Shazna Naushard", "Psychological Counsellor | Lecturer | Life Skills Trainer | Motivational Speaker",
+  "",
+  [("Academic background and qualifications", ["Bachelor's Degree in Social Science (Psychology)",
+      "MSc Candidate in Psychological Counselling",
+      "Advanced Certificate in Psychopharmacology (Ongoing)",
+      "NLP Practitioner",
+      "Additional professional certifications and specialised counselling training",
+      "Practical experience in counselling, psychological assessment and mental health support"]),
+   ("Professional experience", ["Lecturer at several higher education institutions",
+      "Instructor at Ilmbook",
+      "Founder of Sakeen Wellbeing Center",
+      "Professional Psychological Counsellor",
+      "Life Skills Trainer and Motivational Speaker",
+      "Conducts onsite and online mental health awareness programmes, training sessions and personal development workshops"]),
+   ("Areas of expertise and interests", ["Psychological Counselling and Mental Health",
+      "Emotional Intelligence and Self-awareness",
+      "Stress Management and Coping Skills",
+      "Personal Development and Life Skills",
+      "Human Behaviour and Relationships",
+      "Mental Health Education and Awareness"]),
+   ("Professional approach", ["Promotes empathy and meaningful communication",
+      "Encourages emotional wellbeing and resilience",
+      "Makes psychological knowledge practical and accessible",
+      "Empowers individuals to overcome challenges and build healthier relationships",
+      "Committed to continuous learning and holistic personal development"])]),
 ]
 SLOTS = [  # Amithafz's available times: "English|Sinhala|Tamil" day, time
  ("Monday – Friday|සඳුදා – සිකුරාදා|திங்கள் – வெள்ளி", "8.00 AM – 11.00 AM"),
@@ -26,7 +65,7 @@ ARTICLES = [  # (link, title, date). Newest first. link = YouTube video ID, or a
  # ('https://www.linkedin.com/pulse/your-article', 'My LinkedIn article', 'Dec 17, 2026'),
  # ('https://www.facebook.com/yourpage/posts/123', 'My Facebook post', 'Dec 17, 2026'),
  ('XFKUbjhsJKU', 'Positive Thinking மற்றும் Positive Psychology Interventions இடையிலான வேறுபாடு சிறந்தஎதிர்காலம் #tami', 'New video'),
- ('https://www.linkedin.com/pulse/%E0%AE%A8%E0%AE%B0%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%B1-%E0%AE%89%E0%AE%B3%E0%AE%B5%E0%AE%BF%E0%AE%AF%E0%AE%B2-%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3-positive-psychology-interventions-amithafz-2068c/', 'நேர்மறை உளவியல் தலையீடுகள் (Positive Psychology Interventions): மகிழ்ச்சியான மற்றும் அர்த்தமுள்ள வாழ்க்கையை உருவாக்கும் அறிவியல்', 'New article'),
+ ('https://www.linkedin.com/pulse/%E0%AE%A8%E0%AE%B0%E0%AE%AE%E0%AE%B1-%E0%AE%89%E0%AE%B3%E0%AE%B5%E0%AE%AF%E0%AE%B2-%E0%AE%A4%E0%AE%B2%E0%AE%AF%E0%AE%9F%E0%AE%95%E0%AE%B3-positive-psychology-interventions-amithafz-2068c/', 'நேர்மறை உளவியல் தலையீடுகள் (Positive Psychology Interventions): மகிழ்ச்சியான மற்றும் அர்த்தமுள்ள வாழ்க்கையை உருவாக்கும் அறிவியல்', 'New article'),
  ('0uPbB8-DRTI', 'மாதவிடாய் சுழற்சி மற்றும் மனநலம் பெண்களின் உணர்ச்சிப் பயணத்தை | Menstrual Cycle', 'Nov 24, 2026'),
  ('QyF8-quBH7I', 'மன அழுத்தத்தை சமாளிப்பது எப்படி 5 Stress Management Tips in Tamil How to Control Emotion', 'Nov 20, 2026'),
  ('yss26dP2ZnQ', 'மனச்சோர்வுக்கும் குடல் ஆரோக்கியத்திற்கும் என்ன தொடர்பு? | Psychology Tamil Popular Online Resources', 'Nov 14, 2026'),
@@ -414,6 +453,15 @@ main>h1.ct{text-align:left!important;margin-bottom:.45em}
 .cl .grid{grid-template-columns:1fr 1fr}
 .av{width:72px;height:72px;font-size:30px;color:#fff;font-family:Head,Georgia,serif;background:radial-gradient(circle at 30% 25%,#8fb9c4,#124856 60%)}
 .card h3{margin-top:14px}.card .role{color:var(--acc);font-weight:600}
+.profs{display:grid;gap:18px}.prof.g{padding:28px 30px}.prof.g:after{display:none}
+.ph{display:flex;gap:16px;align-items:center;margin-bottom:8px}.ph .av{flex:none;margin:0;width:110px;height:110px;object-fit:cover}.ph h3{margin:0;font-size:1.3rem}.ph .role{margin:2px 0 0;line-height:1.45}
+.prof h4{margin:20px 0 6px;color:var(--acc);font-size:1.02rem;line-height:1.4}.prof p{margin:0 0 10px}.prof ul{margin:0;padding-left:20px;color:var(--mut)}.prof li{margin:3px 0}
+@media(max-width:600px){.prof.g{padding:20px 18px}.ph{flex-direction:column;text-align:center}}
+.prof.acc .ph{cursor:pointer}.prof .pb{line-height:1.7}
+.prof.acc:not(.open) .pb{max-height:10.2em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+.pm{font:inherit;font-weight:600;cursor:pointer;margin-top:12px;padding:7px 18px;border-radius:99px;border:1.5px solid var(--acc);background:#ffffffb0;color:var(--acc)}
+.pm:hover{background:var(--acc);color:#fff}.pm[hidden]{display:none}
+@media print{.prof .pb{max-height:none!important;-webkit-mask-image:none!important;mask-image:none!important}.pm{display:none}}
 @media(max-width:900px){.cl{grid-template-columns:1fr}}
 @media(max-width:600px){.cl .grid{grid-template-columns:1fr}}
 .pl{margin:0 auto;max-width:900px;text-align:center}.pl h2{margin:0 0 14px;font-size:1.35rem}.pl p{color:var(--mut);font-size:14px}
@@ -479,6 +527,10 @@ if(tr){const d=[...document.querySelectorAll('.dots button')],pb=$('#pause'),lab
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{set(true);go(i+ +b.dataset.go)});
  tr.onscroll=()=>{i=Math.round(tr.scrollLeft/tr.clientWidth);d.forEach((b,n)=>b.toggleAttribute('aria-current',n==i))};
  setInterval(()=>p||document.hidden||go(i+1),6000)}
+const pr=[...document.querySelectorAll('.prof')];
+const openP=(c,o)=>{c.classList.toggle('open',o);const b=c.querySelector('.pm');b.setAttribute('aria-expanded',o);b.textContent=o?'Show less':'Show more…';b.setAttribute('aria-label',b.textContent.replace('…','')+' about '+c.querySelector('h3').textContent)};
+pr.forEach(c=>{const b=c.querySelector('.pm'),flip=()=>{const o=!c.classList.contains('open');pr.forEach(x=>openP(x,x===c&&o));if(c.getBoundingClientRect().top<0)c.scrollIntoView()};
+ c.classList.add('acc');b.hidden=false;b.onclick=flip;c.querySelector('.ph').onclick=flip});
 const tb=document.querySelectorAll('.tabs button');
 tb.forEach(b=>b.onclick=()=>{tb.forEach(x=>x.setAttribute('aria-pressed',x==b));const c=b.dataset.c;let n=0;
  document.querySelectorAll('.art').forEach(a=>{const ok=c=='all'||a.dataset.c==c;a.hidden=!ok;n+=ok});$('#ae').hidden=!!n});
@@ -502,6 +554,15 @@ def art(i):
 
 def crisis(l):
     return f'''<aside class="g crisis">{u("crisis",l)}<br><a href="tel:1333">1333 · {u("cs",l)}</a><a href="tel:1926">1926 · {u("mh",l)}</a><a href="tel:1990">1990 · {u("amb",l)}</a></aside>'''
+
+def profile(n,root,name,role,intro,sections):
+    def block(v):
+        if isinstance(v,list): return "<ul>"+"".join(f"<li>{E(x)}</li>" for x in v)+"</ul>"
+        return "".join(f"<p>{E(x)}</p>" for x in v.split("\n"))
+    lead=f"<p>{E(intro)}</p>" if intro else ""
+    return (f'<article class="g card prof" lang="en"><div class="ph"><img class="av" src="{root}assets/{name.lower().replace(" ","-")}.webp" width="110" height="110" alt="{E(name)}"><div><h3>{E(name)}</h3><p class="role">{E(role)}</p></div></div><div class="pb" id="p{n}">{lead}'
+            +"".join(f"<h4>{E(h)}</h4>{block(v)}" for h,v in sections)
+            +f'</div><button class="pm" type="button" aria-expanded="false" aria-controls="p{n}" aria-label="Show more about {E(name)}" hidden>Show more…</button></article>')
 
 def body(l,p):
     book=fn("appointments")
@@ -559,9 +620,9 @@ def body(l,p):
         tabs=f'<button aria-pressed="true" data-c="all">{u("all",l)} <i>{sum(cnt.values())}</i></button>'+"".join(f'<button aria-pressed="false" data-c="{k}">{E(k if k!="Other" else U["other"][l])} <i>{cnt[k]}</i></button>' for k in cats)
         return h+f'<div class="tabs" role="group">{tabs}</div><div class="arts">{c}<p id="ae" class="lead sub" hidden>{u("noart",l)}</p></div>'
     if p=="contact":
-        t="".join(f'<div class="g card"><div class="av">{E(n[0])}</div><h3>{E(n)}</h3><p class="role">{E(r)}</p><p>{E(q_)}<br>{E(lg)}</p></div>' for n,r,q_,lg in TEAM)
+        t="".join(profile(n,"../" if l!="en" else "",*m) for n,m in enumerate(TEAM))
         sl="".join(f'<li><span>{E(T(d)[l])}</span><b>{E(T(v)[l] if "|" in v else v)}</b></li>' for d,v in SLOTS)
-        return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="grid">{t}</div></section></div>'''+crisis(l)
+        return f'''<h1 class="ct">{u(p,l)}</h1><div class="cl"><aside class="g box me"><h3>Amithafz</h3><a class="btn green" href="{WAU(l)}" target="_blank" rel="noopener">{I_WA}WhatsApp {PHONE}</a><a class="btn mail" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><h4>{u("slots",l)}</h4><ul class="slots">{sl}</ul><a class="btn gold" href="{fn("appointments")}">{u("book",l)}</a></aside><section><h2>{u("team",l)}</h2><div class="profs">{t}</div></section></div>'''+crisis(l)
 
 def page(l,p):
     root="../" if l!="en" else ""

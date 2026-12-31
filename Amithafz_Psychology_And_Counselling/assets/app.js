@@ -16,6 +16,10 @@ if(tr){const d=[...document.querySelectorAll('.dots button')],pb=$('#pause'),lab
  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{set(true);go(i+ +b.dataset.go)});
  tr.onscroll=()=>{i=Math.round(tr.scrollLeft/tr.clientWidth);d.forEach((b,n)=>b.toggleAttribute('aria-current',n==i))};
  setInterval(()=>p||document.hidden||go(i+1),6000)}
+const pr=[...document.querySelectorAll('.prof')];
+const openP=(c,o)=>{c.classList.toggle('open',o);const b=c.querySelector('.pm');b.setAttribute('aria-expanded',o);b.textContent=o?'Show less':'Show more…';b.setAttribute('aria-label',b.textContent.replace('…','')+' about '+c.querySelector('h3').textContent)};
+pr.forEach(c=>{const b=c.querySelector('.pm'),flip=()=>{const o=!c.classList.contains('open');pr.forEach(x=>openP(x,x===c&&o));if(c.getBoundingClientRect().top<0)c.scrollIntoView()};
+ c.classList.add('acc');b.hidden=false;b.onclick=flip;c.querySelector('.ph').onclick=flip});
 const tb=document.querySelectorAll('.tabs button');
 tb.forEach(b=>b.onclick=()=>{tb.forEach(x=>x.setAttribute('aria-pressed',x==b));const c=b.dataset.c;let n=0;
  document.querySelectorAll('.art').forEach(a=>{const ok=c=='all'||a.dataset.c==c;a.hidden=!ok;n+=ok});$('#ae').hidden=!!n});
