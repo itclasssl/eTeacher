@@ -67,6 +67,8 @@ PLAYLIST = "PLDI618nb9deY"  # YouTube playlist ID shown on the Articles page
 ARTICLES = [  # (link, title, date). Newest first. link = YouTube video ID, or a full LinkedIn / Facebook / website URL:
  # ('https://www.linkedin.com/pulse/your-article', 'My LinkedIn article', 'Dec 17, 2026'),
  # ('https://www.facebook.com/yourpage/posts/123', 'My Facebook post', 'Dec 17, 2026'),
+ ('WSKTk9xmkv8', 'HUMANISTIC PSYCHOLOGY EXPLAINED MASLOW, CARL ROGERS, ROLLO MAY VIKTOR FRANKL #tutorial #psychology', 'New video'),
+ ('https://www.linkedin.com/pulse/what-humanistic-psychology-how-do-people-develop-full-amithafz-p5tcc/', 'What is Humanistic Psychology? How do people develop their full potential, find meaning in life and achieve personal growth?', 'New article'),
  ('XFKUbjhsJKU', 'Positive Thinking மற்றும் Positive Psychology Interventions இடையிலான வேறுபாடு சிறந்தஎதிர்காலம் #tami', 'New video'),
  ('https://www.linkedin.com/pulse/%E0%AE%A8%E0%AE%B0%E0%AE%AE%E0%AE%B1-%E0%AE%89%E0%AE%B3%E0%AE%B5%E0%AE%AF%E0%AE%B2-%E0%AE%A4%E0%AE%B2%E0%AE%AF%E0%AE%9F%E0%AE%95%E0%AE%B3-positive-psychology-interventions-amithafz-2068c/', 'நேர்மறை உளவியல் தலையீடுகள் (Positive Psychology Interventions): மகிழ்ச்சியான மற்றும் அர்த்தமுள்ள வாழ்க்கையை உருவாக்கும் அறிவியல்', 'New article'),
  ('0uPbB8-DRTI', 'மாதவிடாய் சுழற்சி மற்றும் மனநலம் பெண்களின் உணர்ச்சிப் பயணத்தை | Menstrual Cycle', 'Nov 24, 2026'),
